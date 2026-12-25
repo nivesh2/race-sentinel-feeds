@@ -27,6 +27,23 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Winter Run Stockholm 5K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+DTSTAMP:20261225T233206Z
+UID:winter-run-stockholm-2027-price-bump-5k-20261011@race-sentinel-feeds
+DESCRIPTION:Winter Run Stockholm 5K — 395 SEK through 2026-10-11\, then 
+ 495 SEK.\n\nRegistration: https://events.marathongruppen.se/6c6fa98256498c
+ 8c5b54
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Winter Run Stockholm 5K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Reg Opens Today] Midnattsloppet Stockholm 2027
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
@@ -40,6 +57,18 @@ DESCRIPTION:Registration for Midnattsloppet Stockholm 2027 opens. Note: 'R
 TRANSP:TRANSPARENT
 URL:https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96
  &LanguageId=2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Reg Opens Today] Blodomloppet (Stockholm) 2027
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+DTSTAMP:20261225T233206Z
+UID:blodomloppet-stockholm-2027-reg-opens@race-sentinel-feeds
+DESCRIPTION:Registration opens for Blodomloppet (Stockholm) 2027 (5K\, 10K
+ ).\n\nRegistration: https://blodomloppet.se/vara-lopp/stockholm/#anmalning
+ sinfo
+TRANSP:TRANSPARENT
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Midnattsloppet Stockholm 5K (Saves ~50 SEK)
@@ -81,56 +110,243 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Nyårsloppet Vallentuna 5K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-price-bump-5k-1@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 5K — 300 SEK through 2026-12-01\, th
+ en 350 SEK.\n\nRegistration: https://entrysystem.se/form/nyarsloppet2026/1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Nyårsloppet Vallentuna 5K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Nyårsloppet Vallentuna 5K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-price-bump-5k-2@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 5K — 350 SEK through 2026-12-20\, th
+ en 450 SEK.\n\nRegistration: https://entrysystem.se/form/nyarsloppet2026/1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Nyårsloppet Vallentuna 5K (Saves ~100 SEK
+ )
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Nyårsloppet Vallentuna 5K
+DTSTART;TZID=Europe/Stockholm:20261231T110000
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-race-day-5k@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 5K 2026. \n\nRegistration: https://ent
+ rysystem.se/form/nyarsloppet2026/1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Winter Run Stockholm 5K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261225T233206Z
+UID:winter-run-stockholm-2027-price-bump-5k-2@race-sentinel-feeds
+DESCRIPTION:Winter Run Stockholm 5K — 595 SEK through 2027-01-11\, then 
+ 695 SEK.\n\nRegistration: https://events.marathongruppen.se/6c6fa98256498c
+ 8c5b54
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Winter Run Stockholm 5K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-5k-1@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 5K — 345 SEK through 2027-01-27\, then
+  420 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-stoc
+ kholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Race Day] Winter Run Stockholm 5K
-DTSTART;TZID=Europe/Stockholm:20270130T160000
-DTSTAMP:20261111T230455Z
+DTSTART;TZID=Europe/Stockholm:20270130T170000
+DTSTAMP:20261225T233206Z
 UID:winter-run-stockholm-2027-race-day-5k@race-sentinel-feeds
-CATEGORIES:Running,winter-run-stockholm
-DESCRIPTION:Winter Run Stockholm 2027 – 5K. Start 16:00 (first start sho
- wn by the organizer).\n\nSign up / registration: https://events.marathongr
- uppen.se/6c6fa98256498c8c5b54
+SEQUENCE:1
+DESCRIPTION:Winter Run Stockholm 5K 2027. preliminary first start\n\nRegis
+ tration: https://events.marathongruppen.se/6c6fa98256498c8c5b54
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Run for Pride 5K
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
-DTSTAMP:20261019T004930Z
-UID:run-for-pride-2027-race-day-5k@race-sentinel-feeds
-CATEGORIES:Running,run-for-pride
-DESCRIPTION:Run for Pride 2027 – 5K\, Djurgården. Date per organizer he
- ading\; start time\, registration opening and prices not announced.\n\nSig
- n up / registration: https://runforpride.se/startsida-en/
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-5k-1@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 5K — 200 SEK through 2027-02-28\, t
+ hen 300 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.asp
+ x?EventGroupId=2
 TRANSP:TRANSPARENT
-URL:https://runforpride.se/startsida-en/
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~100 SE
+ K)
+TRIGGER:P0D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Vårruset Stockholm 5K
-DTSTART;TZID=Europe/Stockholm:20270520T183000
-DTSTAMP:20261102T221128Z
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~25 SEK)
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-5k-2@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 5K — 300 SEK through 2027-03-31\, t
+ hen 325 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.asp
+ x?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~25 SEK
+ )
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-5k-2@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 5K — 420 SEK through 2027-04-05\, then
+  495 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-stoc
+ kholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-5k-3@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 5K — 325 SEK through 2027-04-16\, t
+ hen 375 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.asp
+ x?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 5K (Saves ~50 SEK
+ )
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Lidingöloppet Vårmilen 5K
+DTSTART;TZID=Europe/Stockholm:20270417T112500
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-race-day-5k@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 5K 2027. \n\nRegistration: https://en
+ ter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-5k-3@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 5K — 495 SEK through 2027-05-03\, then
+  570 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-stoc
+ kholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Vårruset (Stockholm) 5K
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+DTSTAMP:20261225T233206Z
 UID:varruset-stockholm-2027-race-day-5k@race-sentinel-feeds
-CATEGORIES:Running,varruset-stockholm
-DESCRIPTION:Vårruset Stockholm 2027 – 5K. Start 18:30 (Haku event page)
- \; registration is listed as 'Kommer snart' — opening date and price ste
- ps not announced.\n\nSign up / registration: https://events.marathongruppe
- n.se/varruset-stockholm
+SEQUENCE:1
+DESCRIPTION:Vårruset (Stockholm) 5K 2027. \n\nRegistration: https://event
+ s.marathongruppen.se/varruset-stockholm
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/varruset-stockholm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Blodomloppet 5K
+SUMMARY:[Race Day] Run for Pride (Stockholm) 5K
+DTSTART;TZID=Europe/Stockholm:20270520T173000
+DTSTAMP:20261225T233206Z
+UID:run-for-pride-2027-race-day-5k@race-sentinel-feeds
+SEQUENCE:1
+DESCRIPTION:Run for Pride (Stockholm) 5K 2027. \n\nRegistration: https://m
+ ittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027
+TRANSP:TRANSPARENT
+URL:https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Blodomloppet (Stockholm) 5K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+DTSTAMP:20261225T233206Z
+UID:blodomloppet-stockholm-2027-price-bump-5k-1@race-sentinel-feeds
+DESCRIPTION:Blodomloppet (Stockholm) 5K — 380 SEK through 2027-05-26\, t
+ hen 480 SEK.\n\nRegistration: https://blodomloppet.se/vara-lopp/stockholm/
+ #anmalningsinfo
+TRANSP:TRANSPARENT
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Blodomloppet (Stockholm) 5K (Saves ~100 SE
+ K)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Blodomloppet Stockholm 5K
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
-DTSTAMP:20261102T221128Z
+DTSTAMP:20261225T233206Z
 UID:blodomloppet-stockholm-2027-race-day-5k@race-sentinel-feeds
-CATEGORIES:Running,blodomloppet-stockholm
-DESCRIPTION:Blodomloppet Stockholm 2027 – 5K. Listed as 2 & 3 June 2027 
- (which distance runs on which day is not published)\; start time\, registr
- ation opening and prices not announced.\n\nSign up / registration: https:/
- /blodomloppet.se/vara-lopp/stockholm/
+SEQUENCE:1
+DESCRIPTION:Blodomloppet Stockholm 5K 2027. \n\nRegistration: https://blod
+ omloppet.se/vara-lopp/stockholm/#anmalningsinfo
 TRANSP:TRANSPARENT
-URL:https://blodomloppet.se/vara-lopp/stockholm/
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Race Day] Midnattsloppet Stockholm 5K

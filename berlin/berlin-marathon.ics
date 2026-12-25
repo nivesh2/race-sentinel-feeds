@@ -68,12 +68,12 @@ URL:https://www.generali-berlin-marathon.com/en/registration/run
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Race Day] Berlin Marathon (Generali) 42.2K
-DTSTART;VALUE=DATE:20270926
-DTEND;VALUE=DATE:20270927
-DTSTAMP:20261111T224448Z
+DTSTART;TZID=Europe/Berlin:20270926T084500
+DTSTAMP:20261225T233206Z
 UID:berlin-marathon-2027-race-day-422k@race-sentinel-feeds
-DESCRIPTION:Race day: Berlin Marathon (Generali) 2027\, 42.2K. Registratio
- n / info: https://www.generali-berlin-marathon.com/en/registration/run
+SEQUENCE:1
+DESCRIPTION:Berlin Marathon (Generali) 42.2K 2027. \n\nRegistration: https
+ ://www.generali-berlin-marathon.com/en/registration/run
 TRANSP:TRANSPARENT
 URL:https://www.generali-berlin-marathon.com/en/registration/run
 END:VEVENT

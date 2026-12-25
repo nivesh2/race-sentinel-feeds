@@ -1,138 +1,92 @@
 {
-  "generated_at": "2026-11-12T00:00:34+01:00",
+  "generated_at": "2026-12-26T00:31:46+01:00",
+  "city": "Stockholm",
   "timezone": "Europe/Stockholm",
   "clubs": [
     {
       "slug": "dopest-runners",
       "name": "DOPEST Runners",
-      "tagline": "Stockholms most inclusive running club.",
+      "tagline": "The club welcomes runners with any level of experience.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": true,
       "vibe_tags": [
-        "🧳 Bag drop",
-        "🚶 Walk/run option",
-        "👟 Beginner friendly",
-        "🏃 Pace groups"
+        "🌍 All levels welcome",
+        "👟 Beginner friendly"
       ],
       "perks": {
-        "free": true,
-        "bag_drop": true,
+        "free": "not announced",
+        "bag_drop": "not announced",
         "post_run_social": "not announced",
         "signup_required": "not announced"
       },
-      "pace_range": "Sundays: 3K beginner walk/run, then 7:00, 6:30, 6:00 and 5:30 min/km groups; Thursdays: 7:00, 6:30, 6:00, 5:30, 5:00 and 4:30 min/km groups",
-      "distances_km": "3–12 km (Sundays 3, 5, 8 and 12 km; Thursdays 5 and 7 km)",
+      "pace_range": "not announced",
+      "distances_km": "not announced",
       "weekly_schedule": [
         {
           "day_of_week": "Tuesday",
           "start_time": "18:30",
           "neighborhood": "Liljeholmen",
-          "meeting_point": "Liljeholmshamnen 4",
-          "maps_query": "Liljeholmshamnen+4+Stockholm"
+          "meeting_point": "Årstaängsvägen 13",
+          "maps_query": "Årstaängsvägen+13+Stockholm"
         },
         {
           "day_of_week": "Thursday",
           "start_time": "18:30",
           "neighborhood": "Liljeholmen",
-          "meeting_point": "Liljeholmshamnen 4",
-          "maps_query": "Liljeholmshamnen+4+Stockholm"
+          "meeting_point": "Årstaängsvägen 13",
+          "maps_query": "Årstaängsvägen+13+Stockholm"
         },
         {
           "day_of_week": "Sunday",
           "start_time": "10:00",
           "neighborhood": "Liljeholmen",
-          "meeting_point": "Liljeholmshamnen 4",
-          "maps_query": "Liljeholmshamnen+4+Stockholm"
+          "meeting_point": "Årstaängsvägen 13",
+          "maps_query": "Årstaängsvägen+13+Stockholm"
         }
       ],
       "next_special_event": "not announced",
       "links": {
-        "primary_url": "https://www.instagram.com/dopestrunners",
+        "primary_url": "https://dopest.se/dopest-runners/",
         "strava_url": "https://www.strava.com/clubs/1335714",
         "instagram_handle": "@dopestrunners"
       },
       "sources": [
         {
+          "field": "tagline",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
           "field": "weekly_schedule",
           "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "tagline",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "field": "links",
+          "source_url": "https://dopest.se/dopest-runners/",
+          "fetched_at": "2026-12-26T00:27:20+01:00"
         },
         {
-          "field": "pace_range",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "pace_range",
+          "field": "links",
           "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3544948607374051662",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/dopest-runners",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.strava.com/clubs/1335714/group_events/3532116532199010952",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -141,17 +95,19 @@
       "name": "Haga parkrun",
       "tagline": "A free, fun, and friendly 5K event for everyone.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": true,
       "vibe_tags": [
         "🚶 Walk/run option",
-        "🌍 All levels welcome"
+        "🌍 All levels welcome",
+        "📝 Sign-up needed",
+        "☕ Fika after"
       ],
       "perks": {
         "free": true,
         "bag_drop": "not announced",
-        "post_run_social": "not announced",
+        "post_run_social": "Café Volta, Hagaesplanaden 95, a 10–15 minute walk away",
         "signup_required": "free signup"
       },
       "pace_range": "Any pace — walk, jog or run (no speed requirement)",
@@ -167,7 +123,7 @@
       ],
       "next_special_event": "not announced",
       "links": {
-        "primary_url": "https://www.facebook.com/hagaparkrun",
+        "primary_url": "https://www.parkrun.se/haga/",
         "strava_url": "not announced",
         "instagram_handle": "@hagaparkrun"
       },
@@ -175,47 +131,77 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "pace_range",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/hagaparken-parkrun",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.parkrun.se/haga/course/",
+          "fetched_at": "2026-12-26T00:29:57+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
+        },
+        {
+          "field": "tagline",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.parkrun.se/haga/",
+          "fetched_at": "2026-12-26T00:29:50+01:00"
         }
       ]
     },
@@ -224,7 +210,7 @@
       "name": "Mikkeller Running Club Stockholm",
       "tagline": "In MRC, we run – and then we celebrate with a beer; everyone is welcome, whether you're new or experienced.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-12",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -260,52 +246,47 @@
         {
           "field": "tagline",
           "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "vibe_tags",
+          "field": "links",
           "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.mikkeller.com/mrc/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/mikkeller-running-club",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -314,7 +295,7 @@
       "name": "Run Collective Stockholm",
       "tagline": "Explore Stockholm by running while connecting with others, with a social gathering after each run.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-12",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -344,7 +325,7 @@
           "start_time": "10:15",
           "neighborhood": "Södermalm",
           "meeting_point": "Biscuit Konditoriet",
-          "maps_query": "Biscuit+Konditoriet+Rinvägen+Stockholm"
+          "maps_query": "Biscuit+Konditoriet+Södermalm+Stockholm"
         }
       ],
       "next_special_event": "not announced",
@@ -357,140 +338,47 @@
         {
           "field": "tagline",
           "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "links",
-          "source_url": "https://runcollective.se/",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/run-collective-stockholm",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "links",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/run-collective-stockholm",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        }
-      ]
-    },
-    {
-      "slug": "slowrunners-sthlm",
-      "name": "Slowrunners Sthlm",
-      "tagline": "Run slowly with us — everyone is welcome.",
-      "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-12",
-      "seeded": true,
-      "beginner_friendly": true,
-      "vibe_tags": [
-        "🐌 Slow pace",
-        "🌍 All levels welcome"
-      ],
-      "perks": {
-        "free": true,
-        "bag_drop": "not announced",
-        "post_run_social": "not announced",
-        "signup_required": "not announced"
-      },
-      "pace_range": "8:00–9:00 min/km",
-      "distances_km": "not announced (the Sunday run lasts up to about 90 minutes)",
-      "weekly_schedule": [
-        {
-          "day_of_week": "Sunday",
-          "start_time": "10:00",
-          "neighborhood": "Södermalm (Tantolunden)",
-          "meeting_point": "Tanto outdoor gym (utegymmet)",
-          "maps_query": "Tantolundens+utegym+Stockholm"
-        }
-      ],
-      "next_special_event": "not announced",
-      "links": {
-        "primary_url": "https://www.strava.com/clubs/1730433",
-        "strava_url": "https://www.strava.com/clubs/1730433",
-        "instagram_handle": "not announced"
-      },
-      "sources": [
-        {
-          "field": "tagline",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "pace_range",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "source_url": "https://runcollective.se/",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "distances_km",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "source_url": "https://runcollective.se/",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
-          "field": "beginner_friendly",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "field": "weekly_schedule",
+          "source_url": "https://runcollective.se/",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "links",
-          "source_url": "https://www.strava.com/clubs/1730433/group_events/3545871748987389818",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "source_url": "https://runcollective.se/",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/run-collective-stockholm",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/run-collective-stockholm",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -499,13 +387,12 @@
       "name": "Stockholm Run Club (SRC)",
       "tagline": "Running is the excuse, community is the reason.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-02",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": true,
       "vibe_tags": [
         "🌍 All levels welcome",
         "🧳 Bag drop",
-        "🏃 Pace groups",
         "🤝 Strong community"
       ],
       "perks": {
@@ -514,13 +401,13 @@
         "post_run_social": "not announced",
         "signup_required": "none"
       },
-      "pace_range": "5:00–7:00 min/km (Sunday long run: 5:00, 5:30 and 6:00 pace options)",
-      "distances_km": "Sunday long run 8 or 16 km (8 + 8); Tuesday not announced",
+      "pace_range": "Most runners run 5:00–7:00 min/km",
+      "distances_km": "not announced",
       "weekly_schedule": [
         {
           "day_of_week": "Tuesday",
           "start_time": "18:00",
-          "neighborhood": "Norrmalm",
+          "neighborhood": "Stockholm city centre",
           "meeting_point": "Clarion Hotel Sign",
           "maps_query": "Clarion+Hotel+Sign+Stockholm"
         },
@@ -542,91 +429,51 @@
         {
           "field": "tagline",
           "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "perks",
-          "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "field": "vibe_tags",
+          "source_url": "https://www.stockholmrunclub.com/events",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.stockholmrunclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "weekly_schedule",
           "source_url": "https://www.stockholmrunclub.com/events",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.stockholmrunclub.com/events",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.stockholmrunclub.com/events",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.stockholmrunclub.com/events",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.stockholmrunclub.com/events",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.strava.com/clubs/690747/group_events/3541450111367044812",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.strava.com/clubs/690747/group_events/3541450111367044812",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "perks",
-          "source_url": "https://www.strava.com/clubs/690747/group_events/3541450111367044812",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "source_url": "https://www.stockholmrunclub.com/events",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "vibe_tags",
-          "source_url": "https://www.strava.com/clubs/690747/group_events/3541450111367044812",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "field": "pace_range",
+          "source_url": "https://www.stockholmrunclub.com/events",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         }
       ]
     },
     {
       "slug": "social-run-club-stockholm",
       "name": "Social Run Club Stockholm",
-      "tagline": "A weekly run for everyone in Nackareservatet, for those who want running company without pressure.",
+      "tagline": "The 27 December run meets at Slussen on Sunday. Check the event page before heading to the usual Saturday spot.",
       "first_seen_date": "2026-10-18",
-      "last_seen_date": "2026-11-02",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -639,7 +486,7 @@
         "free": true,
         "bag_drop": false,
         "post_run_social": "Optional fika or food at a nearby restaurant (self-paid)",
-        "signup_required": "free signup"
+        "signup_required": "not announced"
       },
       "pace_range": "About 6–7 min/km, adjusted to the group",
       "distances_km": "6–8 km",
@@ -652,7 +499,12 @@
           "maps_query": "Ông+Vietnam+Blåsut+Stockholm"
         }
       ],
-      "next_special_event": "not announced",
+      "next_special_event": {
+        "title": "Social Run Club för alla",
+        "date": "2026-12-27",
+        "start_time": "15:00",
+        "location": "Slussen, exit towards Guldbron"
+      },
       "links": {
         "primary_url": "https://www.tjamigo.com/social-run-club",
         "strava_url": "not announced",
@@ -662,61 +514,61 @@
         {
           "field": "tagline",
           "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.tjamigo.com/social-run-club",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.tjamigo.com/social-run-club",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.tjamigo.com/social-run-club",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.tjamigo.com/social-run-club",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "next_special_event",
-          "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "source_url": "https://www.tjamigo.com/events/stockholm-social-run-club-for-alla-oJ8N",
+          "fetched_at": "2026-12-26T00:26:58+01:00"
         },
         {
-          "field": "links",
-          "source_url": "https://www.tjamigo.com/social-run-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "links",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/social-run-club-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "field": "tagline",
+          "source_url": "https://www.tjamigo.com/events/stockholm-social-run-club-for-alla-oJ8N",
+          "fetched_at": "2026-12-26T00:26:58+01:00"
         }
       ]
     },
     {
       "slug": "hash-house-harriers",
       "name": "Stockholm Hash House Harriers",
-      "tagline": "A non-competitive running, drinking and social club — shape or level of fitness doesn't matter, everyone is welcome.",
+      "tagline": "Weekly Wednesday social runs for all abilities, with a separate run every other Saturday.",
       "first_seen_date": "2026-10-18",
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -740,16 +592,14 @@
           "neighborhood": "Varies per run (every Wednesday)",
           "meeting_point": "see source link",
           "maps_query": "Stockholm+Hash+House+Harriers+Stockholm"
-        },
-        {
-          "day_of_week": "Saturday",
-          "start_time": "13:00",
-          "neighborhood": "Varies per run (every second Saturday)",
-          "meeting_point": "see source link",
-          "maps_query": "Stockholm+Hash+House+Harriers+Stockholm"
         }
       ],
-      "next_special_event": "not announced",
+      "next_special_event": {
+        "title": "4pack's 15th Hashiversary",
+        "date": "2027-01-20",
+        "start_time": "18:30",
+        "location": "Söder (Södra Station tentative)"
+      },
       "links": {
         "primary_url": "https://www.hash.se/1",
         "strava_url": "not announced",
@@ -759,67 +609,77 @@
         {
           "field": "tagline",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.hash.se/calendar",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "vibe_tags",
-          "source_url": "https://www.hash.se/runs/7604",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "source_url": "https://www.hash.se/pages/15/runs?kennels=suh3",
+          "fetched_at": "2026-12-26T00:27:22+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.hash.se/pages/13/runs?kennels=sah3",
+          "fetched_at": "2026-12-26T00:27:49+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "perks",
-          "source_url": "https://www.hash.se/runs/7604",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "source_url": "https://www.hash.se/pages/15/runs?kennels=suh3",
+          "fetched_at": "2026-12-26T00:27:22+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "perks",
+          "source_url": "https://www.hash.se/pages/13/runs?kennels=sah3",
+          "fetched_at": "2026-12-26T00:27:49+01:00"
+        },
+        {
+          "field": "pace_range",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "next_special_event",
-          "source_url": "https://www.hash.se/calendar",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "field": "distances_km",
+          "source_url": "https://www.hash.se/1",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.hash.se/1",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.hash.se/pages/15/runs?kennels=suh3",
+          "fetched_at": "2026-12-26T00:27:22+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.hash.se/pages/13/runs?kennels=sah3",
+          "fetched_at": "2026-12-26T00:27:49+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.hash.se/1",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "next_special_event",
+          "source_url": "https://www.hash.se/runs/7638",
+          "fetched_at": "2026-12-26T00:25:41+01:00"
         }
       ]
     },
@@ -828,7 +688,7 @@
       "name": "Founders Running Club Stockholm",
       "tagline": "Running and networking for entrepreneurs, professionals and creators, in a healthy, inclusive environment.",
       "first_seen_date": "2026-10-18",
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": "not announced",
       "vibe_tags": [
@@ -862,47 +722,32 @@
         {
           "field": "tagline",
           "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.meetup.com/founders-running-club-stockholm/",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.meetup.com/founders-running-club-stockholm/events/317895550/",
+          "fetched_at": "2026-12-26T00:26:57+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/founders-running-club",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         }
       ]
     },
@@ -911,7 +756,7 @@
       "name": "Söderlöparna Stockholm",
       "tagline": "Söderlöparna runs a relaxed 1.5–2 hour session every Saturday.",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-11-02",
+      "last_seen_date": "2026-12-26",
       "seeded": true,
       "beginner_friendly": "not announced",
       "vibe_tags": [
@@ -945,47 +790,32 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "pace_range",
           "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/soderloparna-stockholm",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         }
       ]
     },
@@ -994,7 +824,7 @@
       "name": "Yo Running Club",
       "tagline": "Your Own Running Club is all about running joy, friendship, and adventure.",
       "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-02",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": "not announced",
       "vibe_tags": [
@@ -1035,47 +865,27 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "weekly_schedule",
           "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/yo-running-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -1084,7 +894,7 @@
       "name": "Runday",
       "tagline": "A welcoming and diverse running community in Stockholm, open to everyone from beginners to seasoned runners.",
       "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-12",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -1105,15 +915,15 @@
           "day_of_week": "Monday",
           "start_time": "18:00",
           "neighborhood": "Östermalm",
-          "meeting_point": "Stadion / Scandic Park",
-          "maps_query": "Scandic+Park+Stockholm"
+          "meeting_point": "Stadion / Scandic Park (varies by run)",
+          "maps_query": "Stockholms+stadion+Stockholm"
         },
         {
           "day_of_week": "Wednesday",
           "start_time": "18:00",
           "neighborhood": "Östermalm",
-          "meeting_point": "Stadion / Scandic Park",
-          "maps_query": "Scandic+Park+Stockholm"
+          "meeting_point": "Stadion / Scandic Park (varies by run)",
+          "maps_query": "Stockholms+stadion+Stockholm"
         }
       ],
       "next_special_event": "not announced",
@@ -1126,47 +936,27 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
-          "field": "perks",
+          "field": "weekly_schedule",
           "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/runday",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -1175,7 +965,7 @@
       "name": "YMR Track Club",
       "tagline": "Running and community are at the core of everything we do — a free run club.",
       "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-02",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": "not announced",
       "vibe_tags": [
@@ -1209,138 +999,32 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "weekly_schedule",
           "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:10+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.runningclubsstockholm.se/clubs/ymr-track-club",
+          "fetched_at": "2026-12-26T00:25:10+01:00"
         },
         {
           "field": "links",
           "source_url": "https://ymrtrackclub.com/",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        }
-      ]
-    },
-    {
-      "slug": "we-run-kista",
-      "name": "We Run Kista",
-      "tagline": "Fun running sessions with professional coaches — whether you're power walking or training for a marathon, everyone is welcome.",
-      "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-02",
-      "seeded": false,
-      "beginner_friendly": true,
-      "vibe_tags": [
-        "📝 Sign-up needed",
-        "🌍 All levels welcome",
-        "🚶 Walk/run option"
-      ],
-      "perks": {
-        "free": true,
-        "bag_drop": "not announced",
-        "post_run_social": "not announced",
-        "signup_required": "free signup"
-      },
-      "pace_range": "Two groups based on fitness level (min/km not announced)",
-      "distances_km": "not announced",
-      "weekly_schedule": [
-        {
-          "day_of_week": "Monday",
-          "start_time": "11:30",
-          "neighborhood": "Kista",
-          "meeting_point": "Kista Innovation Park (blue carpet outside Ericsson studio)",
-          "maps_query": "Kista+Innovation+Park+Grönlandsgången+8+Stockholm"
-        },
-        {
-          "day_of_week": "Wednesday",
-          "start_time": "11:30",
-          "neighborhood": "Kista",
-          "meeting_point": "Kista Innovation Park (blue carpet outside Ericsson studio)",
-          "maps_query": "Kista+Innovation+Park+Grönlandsgången+8+Stockholm"
-        }
-      ],
-      "next_special_event": "not announced",
-      "links": {
-        "primary_url": "https://www.instagram.com/werunkista/",
-        "strava_url": "not announced",
-        "instagram_handle": "@werunkista"
-      },
-      "sources": [
-        {
-          "field": "tagline",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
-        },
-        {
-          "field": "links",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/we-run-kista",
-          "fetched_at": "2026-11-02T23:30:00+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     },
@@ -1349,7 +1033,7 @@
       "name": "Burgers ‘N’ Brew Run Crew",
       "tagline": "Come and join the Burgers N Brew Run Crew.",
       "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": "not announced",
       "vibe_tags": [],
@@ -1380,47 +1064,17 @@
         {
           "field": "tagline",
           "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "weekly_schedule",
           "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "vibe_tags",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
-        },
-        {
-          "field": "next_special_event",
-          "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.runningclubsstockholm.se/clubs/burgers-n-brew-run-crew",
-          "fetched_at": "2026-11-10T08:10:27+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         }
       ]
     },
@@ -1429,7 +1083,7 @@
       "name": "IF Linnéa löpning",
       "tagline": "Everyone is welcome to come and try a session — just show up, with no lower or upper speed limit.",
       "first_seen_date": "2026-10-19",
-      "last_seen_date": "2026-11-12",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -1442,21 +1096,21 @@
         "signup_required": "none"
       },
       "pace_range": "No speed requirement",
-      "distances_km": "About 10–15 km including warm-up and cool-down",
+      "distances_km": "Tuesday and Thursday workouts usually total 10–15 km with warm-up and cool-down",
       "weekly_schedule": [
         {
           "day_of_week": "Tuesday",
           "start_time": "18:30",
           "neighborhood": "Södermalm",
-          "meeting_point": "Zinkensdamms IP (winter: IF Linnéa office)",
-          "maps_query": "Zinkensdamms+IP+Stockholm"
+          "meeting_point": "IF Linnéa office at Zinkensdamms IP (winter)",
+          "maps_query": "IF+Linnéa+kansli+Zinkensdamms+IP+Stockholm"
         },
         {
           "day_of_week": "Thursday",
           "start_time": "18:30",
           "neighborhood": "Södermalm",
-          "meeting_point": "Zinkensdamms IP (winter: IF Linnéa office)",
-          "maps_query": "Zinkensdamms+IP+Stockholm"
+          "meeting_point": "IF Linnéa office at Zinkensdamms IP (winter)",
+          "maps_query": "IF+Linnéa+kansli+Zinkensdamms+IP+Stockholm"
         },
         {
           "day_of_week": "Saturday",
@@ -1476,47 +1130,42 @@
         {
           "field": "tagline",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "weekly_schedule",
-          "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "beginner_friendly",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "vibe_tags",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "perks",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
-          "field": "next_special_event",
+          "field": "pace_range",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.iflinnea.se/sida/?ID=584799",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.iflinnea.se/sida/?ID=584799",
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         },
         {
           "field": "links",
           "source_url": "https://www.iflinnea.se/sida/?ID=584799",
-          "fetched_at": "2026-11-12T00:00:34+01:00"
+          "fetched_at": "2026-12-26T00:25:11+01:00"
         }
       ]
     }

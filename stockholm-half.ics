@@ -41,20 +41,6 @@ TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15113/about
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Premiärmilen / Premiärhalvan 2027
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-DTSTAMP:20261014T145421Z
-UID:premiarmilen-2027-reg-opens@race-sentinel-feeds
-CATEGORIES:Running,premiarmilen
-DESCRIPTION:Registration for Premiärmilen / Premiärhalvan 2027 opens. No
- te: Start date of price Period 1 (25/5 – 7/6) for both races on the offi
- cial 'Prisstegen 2027'.\n\nSign up / registration: https://events.marathon
- gruppen.se/acf9545de3114ebef5bf
-TRANSP:TRANSPARENT
-URL:https://events.marathongruppen.se/acf9545de3114ebef5bf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Premiärhalvan 21.1K (Saves ~100 SEK)
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260607
@@ -71,20 +57,6 @@ ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Premiärhalvan 21.1K (Saves ~100 SEK)
 TRIGGER:PT9H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Stockholm Half Marathon 2027
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-DTSTAMP:20261014T145421Z
-UID:stockholm-half-2027-reg-opens@race-sentinel-feeds
-CATEGORIES:Running,stockholm-half
-DESCRIPTION:Registration for Stockholm Half Marathon 2027 opens. Note: Sta
- rt date of price Period 1 (25/8 – 6/9) on the official 'Prisstegen 2026-
- 2027'.\n\nSign up / registration: https://events.marathongruppen.se/8ca268
- 887b77af349904
-TRANSP:TRANSPARENT
-URL:https://events.marathongruppen.se/8ca268887b77af349904
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Västerås Marathon 21.1K (Saves ~75 SEK)
@@ -124,15 +96,14 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Uppsala Marathon 2027 (half marathon)
+SUMMARY:[Reg Opens Today] Uppsala Marathon (Uppsala) 2027
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-DTSTAMP:20261019T004728Z
+DTSTAMP:20261225T233206Z
 UID:uppsala-marathon-2027-reg-opens@race-sentinel-feeds
-CATEGORIES:Running,uppsala-marathon
-DESCRIPTION:Registration for the Uppsala Half Marathon 2027 (16 Oct 2027) 
- opens on RaceID (registration_starts_at 2026-10-16 00:00). Price 710 SEK.
- \n\nSign up / registration: https://raceid.com/sv/races/15398/about
+SEQUENCE:1
+DESCRIPTION:Registration opens for Uppsala Marathon (Uppsala) 2027 (half).
+ \n\nRegistration: https://raceid.com/sv/races/15398/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15398/about
 END:VEVENT
@@ -173,40 +144,32 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Price Bump in 48h] Stockholm Half Marathon 21.1K (Saves ~150 SEK)
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-DTSTAMP:20261014T145421Z
-UID:stockholm-half-2027-price-bump-half-2@race-sentinel-feeds
-CATEGORIES:Running,stockholm-half
-DESCRIPTION:Stockholm Half Marathon 21.1K: 1045 SEK is valid through 2027-
- 02-14\; from 2027-02-15 the price is 1195 SEK.\n\nSign up / registration: 
- https://events.marathongruppen.se/8ca268887b77af349904
+SUMMARY:[Sold Out] Stockholm Half Marathon
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+DTSTAMP:20261225T233206Z
+UID:stockholm-half-2027-sold-out@race-sentinel-feeds
+DESCRIPTION:Stockholm Half Marathon 2027 — Sold Out. First observed on 2
+ 026-12-26.\n\nRegistration: https://events.marathongruppen.se/8ca268887b77
+ af349904
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/8ca268887b77af349904
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[Price Bump in 48h] Stockholm Half Marathon 21.1K (Saves ~150 
- SEK)
-TRIGGER:PT9H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Västerås Marathon 21.1K (Saves ~50 SEK)
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-DTSTAMP:20261111T230455Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20261225T233206Z
 UID:vasteras-marathon-2027-price-bump-half-3@race-sentinel-feeds
-CATEGORIES:Running,vasteras-marathon
-DESCRIPTION:Västerås Marathon 21.1K: 550 SEK is valid through 2027-03-31
- \; from 2027-04-01 the price is 600 SEK.\n\nSign up / registration: https:
- //raceid.com/sv/races/15113/about
+SEQUENCE:1
+DESCRIPTION:Västerås Marathon 21.1K — 550 SEK through 2027-03-30\, the
+ n 600 SEK.\n\nRegistration: https://raceid.com/sv/races/15113/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15113/about
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Västerås Marathon 21.1K (Saves ~50 SEK)
-TRIGGER:PT9H
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -291,15 +254,47 @@ DESCRIPTION:Stockholm Half Marathon 2027 – 21.1K. Start 15:30 (first sta
 URL:https://events.marathongruppen.se/8ca268887b77af349904
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Uppsala Marathon 21.1K
+SUMMARY:[Price Bump in 48h] Höstrusket 21.1K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261225T233206Z
+UID:hostrusket-2027-price-bump-half-2@race-sentinel-feeds
+DESCRIPTION:Höstrusket 21.1K — 595 SEK through 2027-09-27\, then 695 SE
+ K.\n\nRegistration: https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Höstrusket 21.1K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Uppsala Marathon (Uppsala) 21.1K
 DTSTART;TZID=Europe/Stockholm:20271016T110000
-DTSTAMP:20261102T221128Z
+DTSTAMP:20261225T233206Z
 UID:uppsala-marathon-2027-race-day-half@race-sentinel-feeds
-CATEGORIES:Running,uppsala-marathon
-DESCRIPTION:Uppsala Marathon 2027 – half marathon. Start 11:00 (RaceID).
- \n\nSign up / registration: https://raceid.com/sv/races/15398/about
+SEQUENCE:1
+DESCRIPTION:Uppsala Marathon (Uppsala) 21.1K 2027. \n\nRegistration: https
+ ://raceid.com/sv/races/15398/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15398/about
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Höstrusket 21.1K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+DTSTAMP:20261225T233206Z
+UID:hostrusket-2027-price-bump-half-3@race-sentinel-feeds
+DESCRIPTION:Höstrusket 21.1K — 695 SEK through 2027-10-27\, then 795 SE
+ K.\n\nRegistration: https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Höstrusket 21.1K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Race Day] Höstrusket 21.1K

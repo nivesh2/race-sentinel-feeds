@@ -41,20 +41,6 @@ TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15113/about
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Premiärmilen / Premiärhalvan 2027
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-DTSTAMP:20261014T145421Z
-UID:premiarmilen-2027-reg-opens@race-sentinel-feeds
-CATEGORIES:Running,premiarmilen
-DESCRIPTION:Registration for Premiärmilen / Premiärhalvan 2027 opens. No
- te: Start date of price Period 1 (25/5 – 7/6) for both races on the offi
- cial 'Prisstegen 2027'.\n\nSign up / registration: https://events.marathon
- gruppen.se/acf9545de3114ebef5bf
-TRANSP:TRANSPARENT
-URL:https://events.marathongruppen.se/acf9545de3114ebef5bf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Premiärmilen 10K (Saves ~100 SEK)
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260607
@@ -71,20 +57,6 @@ ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Premiärmilen 10K (Saves ~100 SEK)
 TRIGGER:PT9H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Tjejmilen 2027
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-DTSTAMP:20261019T004928Z
-UID:tjejmilen-2027-reg-opens@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Registration for Tjejmilen Stockholm 2027 (10K\, 4 Sep 2027) o
- pens. Note: start of the first price period (31 Aug – 13 Sep\, 450 SEK) 
- on tjejmilen.se.\n\nSign up / registration: https://events.marathongruppen
- .se/tjejmilen
-TRANSP:TRANSPARENT
-URL:https://events.marathongruppen.se/tjejmilen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Västerås Marathon 10K (Saves ~50 SEK)
@@ -105,21 +77,37 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Price Bump in 48h] Tjejmilen 10K (Saves ~145 SEK)
+SUMMARY:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~145 SEK)
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-DTSTAMP:20261019T004928Z
+DTSTAMP:20261225T233206Z
 UID:tjejmilen-2027-price-bump-10k-1@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Tjejmilen 10K: 450 SEK is valid through 2026-09-13\; from 2026
- -09-14 the price is 595 SEK.\n\nSign up / registration: https://events.mar
- athongruppen.se/tjejmilen
+SEQUENCE:1
+DESCRIPTION:Tjejmilen (Stockholm) 10K — 450 SEK through 2026-09-13\, the
+ n 595 SEK.\n\nRegistration: https://events.marathongruppen.se/tjejmilen
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/tjejmilen
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Price Bump in 48h] Tjejmilen 10K (Saves ~145 SEK)
-TRIGGER:PT9H
+DESCRIPTION:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~145 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Winter Run Stockholm 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+DTSTAMP:20261225T233206Z
+UID:winter-run-stockholm-2027-price-bump-10k-20261011@race-sentinel-feeds
+DESCRIPTION:Winter Run Stockholm 10K — 395 SEK through 2026-10-11\, then
+  495 SEK.\n\nRegistration: https://events.marathongruppen.se/6c6fa98256498
+ c8c5b54
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Winter Run Stockholm 10K (Saves ~100 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -205,6 +193,18 @@ URL:https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96
  &LanguageId=2
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Reg Opens Today] Blodomloppet (Stockholm) 2027
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+DTSTAMP:20261225T233206Z
+UID:blodomloppet-stockholm-2027-reg-opens@race-sentinel-feeds
+DESCRIPTION:Registration opens for Blodomloppet (Stockholm) 2027 (5K\, 10K
+ ).\n\nRegistration: https://blodomloppet.se/vara-lopp/stockholm/#anmalning
+ sinfo
+TRANSP:TRANSPARENT
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Midnattsloppet Stockholm 10K (Saves ~50 SEK)
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
@@ -244,69 +244,180 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Price Bump in 48h] Tjejmilen 10K (Saves ~50 SEK)
+SUMMARY:[Price Bump in 48h] Nyårsloppet Vallentuna 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-price-bump-10k-1@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 10K — 300 SEK through 2026-12-01\, t
+ hen 350 SEK.\n\nRegistration: https://entrysystem.se/form/nyarsloppet2026/
+ 1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Nyårsloppet Vallentuna 10K (Saves ~50 SEK
+ )
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Nyårsloppet Vallentuna 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 10K — 350 SEK through 2026-12-20\, t
+ hen 450 SEK.\n\nRegistration: https://entrysystem.se/form/nyarsloppet2026/
+ 1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Nyårsloppet Vallentuna 10K (Saves ~100 SE
+ K)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Nyårsloppet Vallentuna 10K
+DTSTART;TZID=Europe/Stockholm:20261231T120000
+DTSTAMP:20261225T233206Z
+UID:nyarsloppet-vallentuna-2026-race-day-10k@race-sentinel-feeds
+DESCRIPTION:Nyårsloppet Vallentuna 10K 2026. \n\nRegistration: https://en
+ trysystem.se/form/nyarsloppet2026/1
+TRANSP:TRANSPARENT
+URL:https://entrysystem.se/form/nyarsloppet2026/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261225T233206Z
+UID:soder-runt-2027-price-bump-10k-1@race-sentinel-feeds
+DESCRIPTION:Söder Runt 10K — 549 SEK through 2027-01-06\, then 599 SEK.
+ \n\nRegistration: https://raceid.com/sv/races/15181/about
+TRANSP:TRANSPARENT
+URL:https://raceid.com/sv/races/15181/about
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Winter Run Stockholm 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261225T233206Z
+UID:winter-run-stockholm-2027-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Winter Run Stockholm 10K — 595 SEK through 2027-01-11\, then
+  695 SEK.\n\nRegistration: https://events.marathongruppen.se/6c6fa98256498
+ c8c5b54
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Winter Run Stockholm 10K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~50 SEK)
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261019T004928Z
+DTSTAMP:20261225T233206Z
 UID:tjejmilen-2027-price-bump-10k-2@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Tjejmilen 10K: 595 SEK is valid through 2027-01-13\; from 2027
- -01-14 the price is 645 SEK.\n\nSign up / registration: https://events.mar
- athongruppen.se/tjejmilen
+SEQUENCE:1
+DESCRIPTION:Tjejmilen (Stockholm) 10K — 595 SEK through 2027-01-13\, the
+ n 645 SEK.\n\nRegistration: https://events.marathongruppen.se/tjejmilen
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/tjejmilen
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Price Bump in 48h] Tjejmilen 10K (Saves ~50 SEK)
-TRIGGER:PT9H
+DESCRIPTION:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~50 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Race Day] Winter Run Stockholm 10K
-DTSTART;TZID=Europe/Stockholm:20270130T160000
-DTSTAMP:20261111T230455Z
+DTSTART;TZID=Europe/Stockholm:20270130T180000
+DTSTAMP:20261225T233206Z
 UID:winter-run-stockholm-2027-race-day-10k@race-sentinel-feeds
-CATEGORIES:Running,winter-run-stockholm
-DESCRIPTION:Winter Run Stockholm 2027 – 10K. Start 16:00 (first start sh
- own by the organizer).\n\nSign up / registration: https://events.marathong
- ruppen.se/6c6fa98256498c8c5b54
+SEQUENCE:1
+DESCRIPTION:Winter Run Stockholm 10K 2027. preliminary first start\n\nRegi
+ stration: https://events.marathongruppen.se/6c6fa98256498c8c5b54
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Price Bump in 48h] Tjejmilen 10K (Saves ~100 SEK)
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-10k-1@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 10K — 300 SEK through 2027-02-28\, 
+ then 400 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.as
+ px?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~100 S
+ EK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~100 SEK)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261019T004928Z
+DTSTAMP:20261225T233206Z
 UID:tjejmilen-2027-price-bump-10k-3@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Tjejmilen 10K: 645 SEK is valid through 2027-03-14\; from 2027
- -03-15 the price is 745 SEK.\n\nSign up / registration: https://events.mar
- athongruppen.se/tjejmilen
+SEQUENCE:1
+DESCRIPTION:Tjejmilen (Stockholm) 10K — 645 SEK through 2027-03-14\, the
+ n 745 SEK.\n\nRegistration: https://events.marathongruppen.se/tjejmilen
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/tjejmilen
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Price Bump in 48h] Tjejmilen 10K (Saves ~100 SEK)
-TRIGGER:PT9H
+DESCRIPTION:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~100 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Västerås Marathon 10K (Saves ~50 SEK)
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-DTSTAMP:20261111T230455Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20261225T233206Z
 UID:vasteras-marathon-2027-price-bump-10k-3@race-sentinel-feeds
-CATEGORIES:Running,vasteras-marathon
-DESCRIPTION:Västerås Marathon 10K: 450 SEK is valid through 2027-03-31\;
-  from 2027-04-01 the price is 500 SEK.\n\nSign up / registration: https://
- raceid.com/sv/races/15113/about
+SEQUENCE:1
+DESCRIPTION:Västerås Marathon 10K — 450 SEK through 2027-03-30\, then 
+ 500 SEK.\n\nRegistration: https://raceid.com/sv/races/15113/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15113/about
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Västerås Marathon 10K (Saves ~50 SEK)
-TRIGGER:PT9H
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 10K — 400 SEK through 2027-03-31\, 
+ then 450 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.as
+ px?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~50 SE
+ K)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -318,6 +429,34 @@ CATEGORIES:Running,premiarmilen
 DESCRIPTION:Premiärmilen 2027 – 10K. Start 11:00 (preliminary).\n\nSign
   up / registration: https://events.marathongruppen.se/acf9545de3114ebef5bf
 URL:https://events.marathongruppen.se/acf9545de3114ebef5bf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-price-bump-10k-3@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 10K — 450 SEK through 2027-04-16\, 
+ then 500 SEK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.as
+ px?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet Vårmilen 10K (Saves ~50 SE
+ K)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Lidingöloppet Vårmilen 10K
+DTSTART;TZID=Europe/Stockholm:20270417T110000
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-varmilen-2027-race-day-10k@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet Vårmilen 10K 2027. \n\nRegistration: https://e
+ nter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Höstrusket 10K (Saves ~100 SEK)
@@ -335,6 +474,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Höstrusket 10K (Saves ~100 SEK)
 TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet 10K (Saves ~30 SEK)
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-10k-1@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 10K — 525 SEK through 2027-04-30\, then 555 S
+ EK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGr
+ oupId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 10K (Saves ~30 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -379,48 +535,120 @@ DESCRIPTION:Kungsholmen Runt 2027 – 10K. Start 11:00 (first start group)
 URL:https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Run for Pride 10K
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
-DTSTAMP:20261019T004930Z
-UID:run-for-pride-2027-race-day-10k@race-sentinel-feeds
-CATEGORIES:Running,run-for-pride
-DESCRIPTION:Run for Pride 2027 – 10K\, Djurgården. Date per organizer h
- eading\; start time\, registration opening and prices not announced.\n\nSi
- gn up / registration: https://runforpride.se/startsida-en/
+SUMMARY:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DTSTAMP:20261225T233206Z
+UID:soder-runt-2027-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Söder Runt 10K — 599 SEK through 2027-05-14\, then 649 SEK.
+ \n\nRegistration: https://raceid.com/sv/races/15181/about
 TRANSP:TRANSPARENT
-URL:https://runforpride.se/startsida-en/
+URL:https://raceid.com/sv/races/15181/about
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Blodomloppet 10K
+SUMMARY:[Race Day] Run for Pride (Stockholm) 10K
+DTSTART;TZID=Europe/Stockholm:20270520T173000
+DTSTAMP:20261225T233206Z
+UID:run-for-pride-2027-race-day-10k@race-sentinel-feeds
+SEQUENCE:1
+DESCRIPTION:Run for Pride (Stockholm) 10K 2027. \n\nRegistration: https://
+ mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027
+TRANSP:TRANSPARENT
+URL:https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Blodomloppet (Stockholm) 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+DTSTAMP:20261225T233206Z
+UID:blodomloppet-stockholm-2027-price-bump-10k-1@race-sentinel-feeds
+DESCRIPTION:Blodomloppet (Stockholm) 10K — 380 SEK through 2027-05-26\, 
+ then 480 SEK.\n\nRegistration: https://blodomloppet.se/vara-lopp/stockholm
+ /#anmalningsinfo
+TRANSP:TRANSPARENT
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Blodomloppet (Stockholm) 10K (Saves ~100 S
+ EK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Blodomloppet Stockholm 10K
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
-DTSTAMP:20261102T221128Z
+DTSTAMP:20261225T233206Z
 UID:blodomloppet-stockholm-2027-race-day-10k@race-sentinel-feeds
-CATEGORIES:Running,blodomloppet-stockholm
-DESCRIPTION:Blodomloppet Stockholm 2027 – 10K. Listed as 2 & 3 June 2027
-  (which distance runs on which day is not published)\; start time\, regist
- ration opening and prices not announced.\n\nSign up / registration: https:
- //blodomloppet.se/vara-lopp/stockholm/
+SEQUENCE:1
+DESCRIPTION:Blodomloppet Stockholm 10K 2027. \n\nRegistration: https://blo
+ domloppet.se/vara-lopp/stockholm/#anmalningsinfo
 TRANSP:TRANSPARENT
-URL:https://blodomloppet.se/vara-lopp/stockholm/
+URL:https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Price Bump in 48h] Tjejmilen 10K (Saves ~100 SEK)
+SUMMARY:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DTSTAMP:20261225T233206Z
+UID:soder-runt-2027-price-bump-10k-3@race-sentinel-feeds
+DESCRIPTION:Söder Runt 10K — 649 SEK through 2027-06-04\, then 699 SEK.
+ \n\nRegistration: https://raceid.com/sv/races/15181/about
+TRANSP:TRANSPARENT
+URL:https://raceid.com/sv/races/15181/about
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Söder Runt 10K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Söder Runt 10K
+DTSTART;TZID=Europe/Stockholm:20270605T194500
+DTSTAMP:20261225T233206Z
+UID:soder-runt-2027-race-day-10k@race-sentinel-feeds
+DESCRIPTION:Söder Runt 10K 2027. preliminary first start\n\nRegistration:
+  https://raceid.com/sv/races/15181/about
+TRANSP:TRANSPARENT
+URL:https://raceid.com/sv/races/15181/about
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~100 SEK)
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
-DTSTAMP:20261019T004928Z
+DTSTAMP:20261225T233206Z
 UID:tjejmilen-2027-price-bump-10k-4@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Tjejmilen 10K: 745 SEK is valid through 2027-06-20\; from 2027
- -06-21 the price is 845 SEK.\n\nSign up / registration: https://events.mar
- athongruppen.se/tjejmilen
+SEQUENCE:1
+DESCRIPTION:Tjejmilen (Stockholm) 10K — 745 SEK through 2027-06-20\, the
+ n 845 SEK.\n\nRegistration: https://events.marathongruppen.se/tjejmilen
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/tjejmilen
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[Price Bump in 48h] Tjejmilen 10K (Saves ~100 SEK)
-TRIGGER:PT9H
+DESCRIPTION:[Price Bump in 48h] Tjejmilen (Stockholm) 10K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet 10K (Saves ~40 SEK)
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 10K — 555 SEK through 2027-06-30\, then 595 S
+ EK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGr
+ oupId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 10K (Saves ~40 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -454,14 +682,30 @@ URL:https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96
  &LanguageId=2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Tjejmilen 10K
+SUMMARY:[Price Bump in 48h] Lidingöloppet 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-10k-3@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 10K — 595 SEK through 2027-08-25\, then 645 S
+ EK.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGr
+ oupId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 10K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Tjejmilen (Stockholm) 10K
 DTSTART;TZID=Europe/Stockholm:20270904T120000
-DTSTAMP:20261019T004928Z
+DTSTAMP:20261225T233206Z
 UID:tjejmilen-2027-race-day-10k@race-sentinel-feeds
-CATEGORIES:Running,tjejmilen
-DESCRIPTION:Tjejmilen 2027 – 10K\, Södra Djurgården. First start 12:00
-  (Haku event page).\n\nSign up / registration: https://events.marathongrup
- pen.se/tjejmilen
+SEQUENCE:1
+DESCRIPTION:Tjejmilen (Stockholm) 10K 2027. preliminary\n\nRegistration: h
+ ttps://events.marathongruppen.se/tjejmilen
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/tjejmilen
 END:VEVENT
@@ -484,6 +728,33 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Höstrusket 10K (Saves ~100 SEK)
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261225T233206Z
+UID:hostrusket-2027-price-bump-10k-2@race-sentinel-feeds
+DESCRIPTION:Höstrusket 10K — 495 SEK through 2027-09-27\, then 595 SEK.
+ \n\nRegistration: https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Höstrusket 10K (Saves ~100 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Lidingöloppet 10K
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-race-day-10k@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 10K 2027. \n\nRegistration: https://enter.lidin
+ goloppet.se/Web/Step1.aspx?EventGroupId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Race Day] Hässelbyloppet 10K
 DTSTART;TZID=Europe/Stockholm:20271003T120000
 DTSTAMP:20261014T145421Z
@@ -494,14 +765,29 @@ DESCRIPTION:Hässelbyloppet 2027 – 10K. Start 12:00 (preliminary).\n\nSi
 URL:https://events.marathongruppen.se/hasselbyloppet
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Höstrusket 10K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+DTSTAMP:20261225T233206Z
+UID:hostrusket-2027-price-bump-10k-3@race-sentinel-feeds
+DESCRIPTION:Höstrusket 10K — 595 SEK through 2027-10-27\, then 645 SEK.
+ \n\nRegistration: https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Höstrusket 10K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Race Day] Höstrusket 10K
-DTSTART;TZID=Europe/Stockholm:20271113T091500
-DTSTAMP:20261111T230455Z
+DTSTART;TZID=Europe/Stockholm:20271113T130000
+DTSTAMP:20261225T233206Z
 UID:hostrusket-2027-race-day-10k@race-sentinel-feeds
-CATEGORIES:Running,hostrusket
-DESCRIPTION:Höstrusket 2027 – 10K. Start 09:15 (first start shown by th
- e organizer).\n\nSign up / registration: https://events.marathongruppen.se
- /1e4d970e7bb271bd7ea3
+SEQUENCE:1
+DESCRIPTION:Höstrusket 10K 2027. approximate first start\n\nRegistration:
+  https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
 TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/1e4d970e7bb271bd7ea3
 END:VEVENT

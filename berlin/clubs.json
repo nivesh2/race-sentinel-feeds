@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T22:49:15Z",
+  "generated_at": "2026-12-26T00:27:42+01:00",
   "city": "Berlin",
   "timezone": "Europe/Berlin",
   "clubs": [
@@ -8,7 +8,7 @@
       "name": "Hasenheide parkrun",
       "tagline": "A free, social and friendly weekly 5 km run or walk — walk, jog, run, volunteer or watch.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -42,34 +42,49 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:00+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.parkrun.com.de/hasenheide/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.parkrun.com.de/hasenheide/",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
         }
       ]
     },
@@ -78,7 +93,7 @@
       "name": "Tempelhofer Feld parkrun",
       "tagline": "A free, social and friendly weekly 5 km run or walk — walk, jog, run, volunteer or watch.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -112,34 +127,49 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:04+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.parkrun.com.de/tempelhoferfeld/",
+          "fetched_at": "2026-12-26T00:27:04+01:00"
         }
       ]
     },
@@ -148,7 +178,7 @@
       "name": "Mauerweg parkrun",
       "tagline": "A free, social and friendly weekly 5 km run or walk — walk, jog, run, volunteer or watch.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -182,34 +212,49 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:06+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.parkrun.com.de/mauerweg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.parkrun.com.de/mauerweg/",
+          "fetched_at": "2026-12-26T00:27:06+01:00"
         }
       ]
     },
@@ -218,7 +263,7 @@
       "name": "Großer Spektesee parkrun",
       "tagline": "A free, social and friendly weekly 5 km run or walk — walk, jog, run, volunteer or watch.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -252,34 +297,49 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:08+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.parkrun.com.de/grosserspektesee/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.parkrun.com.de/grosserspektesee/",
+          "fetched_at": "2026-12-26T00:27:08+01:00"
         }
       ]
     },
@@ -288,9 +348,9 @@
       "name": "KRAFT Runners Berlin",
       "tagline": "Free weekly KRAFT Tuesday training in Mitte — no sign-up, every pace welcome, bag drop on site.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
-      "beginner_friendly": true,
+      "beginner_friendly": "not announced",
       "vibe_tags": [
         "🧳 Bag drop",
         "🌍 All levels welcome",
@@ -321,39 +381,54 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://kraftrunners.de/about",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:05+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:05+01:00"
         },
         {
-          "field": "distances_km",
+          "field": "weekly_schedule",
           "source_url": "https://kraftrunners.de/berlin",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://kraftrunners.de/berlin",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://kraftrunners.de/berlin",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://kraftrunners.de/berlin",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://kraftrunners.de/berlin",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "tagline",
+          "source_url": "https://kraftrunners.de/about",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://kraftrunners.de/about",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://kraftrunners.de/about",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
         }
       ]
     },
@@ -362,7 +437,7 @@
       "name": "Coffee Run Club Lichtenberg",
       "tagline": "Fuelled by a pre-workout espresso, a scenic Saturday run to Treptower Park with 5k or 10k routes.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -394,24 +469,39 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:06+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.meetup.com/coffee-run-club-lichtenberg/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
         }
       ]
     },
@@ -420,7 +510,7 @@
       "name": "Berlin Runners",
       "tagline": "Group runs through the parks of Berlin for anyone interested in running short, medium and long distances.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": "not announced",
       "vibe_tags": [],
@@ -463,33 +553,43 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.meetup.com/berlin-running/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.meetup.com/berlin-running/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.meetup.com/berlin-running/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:06+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.meetup.com/berlin-running/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.meetup.com/berlin-running/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.meetup.com/berlin-running/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.meetup.com/berlin-running/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.meetup.com/berlin-running/",
+          "fetched_at": "2026-12-26T00:25:06+01:00"
         }
       ]
     },
     {
       "slug": "founders-running-club-berlin",
       "name": "Founders Running Club Berlin",
-      "tagline": "Weekly easy runs and networking for founders, investors, tech and creative people through Tiergarten.",
+      "tagline": "Meet at Fit Cake from 09:45 for coffee before the 10:15 networking run through Tiergarten.",
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-11",
+      "last_seen_date": "2026-12-26",
       "seeded": false,
       "beginner_friendly": true,
       "vibe_tags": [
@@ -509,7 +609,7 @@
       "weekly_schedule": [
         {
           "day_of_week": "Saturday",
-          "start_time": "10:00",
+          "start_time": "10:15",
           "neighborhood": "Mitte",
           "meeting_point": "Fit Cake Concept, Forum an der Museumsinsel 6",
           "maps_query": "Fit+Cake+Concept+Forum+an+der+Museumsinsel+6+Berlin"
@@ -523,34 +623,244 @@
       },
       "sources": [
         {
-          "field": "weekly_schedule",
+          "field": "name",
           "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "perks",
-          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "pace_range",
-          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "distances_km",
-          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
-        },
-        {
-          "field": "beginner_friendly",
-          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:05+01:00"
         },
         {
           "field": "tagline",
           "source_url": "https://www.meetup.com/founders-running-club-berlin/",
-          "fetched_at": "2026-11-11T22:49:15Z"
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.meetup.com/founders-running-club-berlin/",
+          "fetched_at": "2026-12-26T00:25:05+01:00"
+        }
+      ]
+    },
+    {
+      "slug": "berlin-harriers",
+      "name": "Berlin Harriers",
+      "tagline": "Free English-speaking runs around Berlin, from social loops to track sessions.",
+      "vibe_tags": [
+        "🇬🇧 English friendly",
+        "☕ Fika after",
+        "🌍 All levels welcome",
+        "👟 Beginner friendly"
+      ],
+      "pace_range": "Conversational on Monday, Thursday and Friday, all paces on track and at parkrun",
+      "distances_km": "5–10 km",
+      "weekly_schedule": [
+        {
+          "day_of_week": "Monday",
+          "start_time": "18:30",
+          "meeting_point": "East of the Siegessäule",
+          "neighborhood": "Tiergarten",
+          "maps_query": "East+of+the+Siegessäule+Berlin"
+        },
+        {
+          "day_of_week": "Tuesday",
+          "start_time": "19:15",
+          "meeting_point": "see source link",
+          "neighborhood": "not announced",
+          "maps_query": "Berlin+Harriers+Berlin"
+        },
+        {
+          "day_of_week": "Thursday",
+          "start_time": "06:45",
+          "meeting_point": "Prisma Pavillon on the Landwehrkanal",
+          "neighborhood": "not announced",
+          "maps_query": "Prisma+Pavillon+on+the+Landwehrkanal+Berlin"
+        },
+        {
+          "day_of_week": "Friday",
+          "start_time": "12:30",
+          "meeting_point": "Hasenheide or Tempelhofer Feld parkrun",
+          "neighborhood": "Mitte",
+          "maps_query": "parkrun+Berlin"
+        }
+      ],
+      "perks": {
+        "free": true,
+        "bag_drop": "not announced",
+        "signup_required": "none",
+        "post_run_social": "Thursday coffee and pastry at La Maison"
+      },
+      "links": {
+        "primary_url": "https://berlinharriers.de",
+        "strava_url": "not announced",
+        "instagram_handle": "not announced"
+      },
+      "first_seen_date": "2026-12-26",
+      "seeded": false,
+      "beginner_friendly": true,
+      "next_special_event": "not announced",
+      "last_seen_date": "2026-12-26",
+      "sources": [
+        {
+          "field": "name",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "tagline",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://berlinharriers.de",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
+        }
+      ]
+    },
+    {
+      "slug": "run-n-rave",
+      "name": "RUN-N-RAVE",
+      "tagline": "An easy Thursday run with a workout, music and breakfast, usually at CIC Berlin.",
+      "vibe_tags": [
+        "☕ Fika after",
+        "👟 Beginner friendly",
+        "🌍 All levels welcome"
+      ],
+      "pace_range": "Easy, at your own pace",
+      "distances_km": "3.5 km",
+      "weekly_schedule": [
+        {
+          "day_of_week": "Thursday",
+          "start_time": "07:00",
+          "meeting_point": "CIC Berlin",
+          "neighborhood": "not announced",
+          "maps_query": "CIC+Berlin+Berlin"
+        }
+      ],
+      "perks": {
+        "free": true,
+        "bag_drop": "not announced",
+        "signup_required": "not announced",
+        "post_run_social": "Breakfast or coffee with a DJ"
+      },
+      "links": {
+        "primary_url": "https://www.runrave.fun/",
+        "strava_url": "not announced",
+        "instagram_handle": "run_n_rave"
+      },
+      "first_seen_date": "2026-12-26",
+      "seeded": false,
+      "beginner_friendly": true,
+      "next_special_event": "not announced",
+      "last_seen_date": "2026-12-26",
+      "sources": [
+        {
+          "field": "name",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "tagline",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "weekly_schedule",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "links",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "pace_range",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "beginner_friendly",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "distances_km",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "vibe_tags",
+          "source_url": "https://www.runrave.fun/",
+          "fetched_at": "2026-12-26T00:26:01+01:00"
+        },
+        {
+          "field": "perks",
+          "source_url": "https://lu.ma/runrave",
+          "fetched_at": "2026-12-26T00:26:28+01:00"
         }
       ]
     }

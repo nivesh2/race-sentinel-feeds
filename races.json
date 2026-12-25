@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T00:04:55+01:00",
+  "generated_at": "2026-12-26T00:31:27+01:00",
   "city": "Stockholm",
   "timezone": "Europe/Stockholm",
   "currency": "SEK",
@@ -23,104 +23,87 @@
           "start_time_note": "preliminary"
         }
       ],
-      "registration_opens": {
-        "date": "2026-05-25",
-        "time": null,
-        "note": "First sale window (two weeks around the turn of May/June 2026): the organizer's registration page said 'Anmälan till 2027 öppnar den 25 maj' (no time stated). Per the press release the remaining ~4,000 places re-opened 2026-08-24 09:00 and sold out the same day.",
-        "reopened": {
-          "date": "2026-08-24",
-          "time": "09:00"
-        }
-      },
+      "registration_url": "https://events.marathongruppen.se/ab4b4e164c269a523608",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "marathon",
           "tier": 1,
-          "price_sek": 1295,
           "valid_until": "not announced",
-          "valid_until_note": "Official 'Prisstegen 2027' (stockholmmarathon.se/start/lopare/, re-read 2026-10-14) lists Period 1-4 prices with no dates; period end dates are not published anywhere found."
+          "price": 1295,
+          "currency": "SEK"
         },
         {
           "distance": "marathon",
           "tier": 2,
-          "price_sek": 1495,
           "valid_until": "not announced",
-          "valid_until_note": "Official 'Prisstegen 2027' (stockholmmarathon.se/start/lopare/, re-read 2026-10-14) lists Period 1-4 prices with no dates; period end dates are not published anywhere found."
+          "price": 1495,
+          "currency": "SEK"
         },
         {
           "distance": "marathon",
           "tier": 3,
-          "price_sek": 1795,
           "valid_until": "not announced",
-          "valid_until_note": "Official 'Prisstegen 2027' (stockholmmarathon.se/start/lopare/, re-read 2026-10-14) lists Period 1-4 prices with no dates; period end dates are not published anywhere found."
+          "price": 1795,
+          "currency": "SEK"
         },
         {
           "distance": "marathon",
           "tier": 4,
-          "price_sek": 1995,
           "valid_until": "not announced",
-          "valid_until_note": "Official 'Prisstegen 2027' (stockholmmarathon.se/start/lopare/, re-read 2026-10-14) lists Period 1-4 prices with no dates; period end dates are not published anywhere found."
+          "price": 1995,
+          "currency": "SEK"
         }
       ],
-      "price_tiers_note": "Official 'Prisstegen 2027' lists Period 1-4 prices without dates; moot while sold out.",
       "capacity_status": {
         "status": "sold_out",
-        "wording": "29 Maj 2027 – slutsålt (official site); 'Utsåld' on the registration page",
-        "first_detected": "2026-10-14",
-        "organizer_announced": "2026-08-24",
-        "last_confirmed": "2026-11-10"
+        "wording": "The organizer marks the 2027 race sold out.",
+        "first_detected": "2026-10-14"
       },
-      "registration_url": "https://events.marathongruppen.se/ab4b4e164c269a523608",
-      "badge": "sold_out",
-      "headline": "Sold out; the last 4,000 places went the day they were re-released (24 Aug 2026).",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-05-29",
-        "label": "Race day: Stockholm Marathon"
+      "registration_opens": {
+        "date": "2026-05-25",
+        "time": null
       },
-      "notes": [
-        "Sold out for the fourth year in a row; the 2027 race sold out faster than ever (Marathongruppen press release, mynewsdesk).",
-        "21,000 of 25,000 places were sold in the first two weeks after the 25 May 2026 opening; the remaining 4,000 re-opened 24 Aug 2026 (Runner's World).",
-        "Official price ladder has four periods (1,295 / 1,495 / 1,795 / 1,995 SEK) but no dates are published for them."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://stockholmmarathon.se/start/lopare/",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://stockholmmarathon.se/start/lopare/",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
-        },
-        {
-          "field": "race_day.start_time",
-          "source_url": "https://stockholmmarathon.se/start/lopare/",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://stockholmmarathon.se/start/lopare/",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://stockholmmarathon.se/start/lopare/",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/ab4b4e164c269a523608",
-          "fetched_at": "2026-11-10T08:09:23+01:00"
+          "source_url": "https://stockholmmarathon.se/",
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/ab4b4e164c269a523608",
-          "fetched_at": "2026-11-10T08:09:23+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://events.marathongruppen.se/cc5881137b11c9e139f9",
+          "fetched_at": "2026-12-26T00:26:42+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "The 29 May 2027 marathon is sold out.",
+      "notes": [],
+      "badge": "sold_out",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-05-29",
+        "label": "Race day"
+      }
     },
     {
       "slug": "stockholm-half",
@@ -141,94 +124,75 @@
           "start_time_note": "first start, preliminary"
         }
       ],
-      "registration_opens": {
-        "date": "2026-08-25",
-        "time": null,
-        "note": "Start date of price Period 1 (25/8 – 6/9) on the official 'Prisstegen 2026-2027'."
-      },
+      "registration_url": "https://events.marathongruppen.se/8ca268887b77af349904",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "half",
           "tier": 1,
-          "price_sek": 895,
           "valid_from": "2026-08-25",
-          "valid_until": "2026-09-06"
+          "valid_until": "2026-09-06",
+          "price": 895,
+          "currency": "SEK"
         },
         {
           "distance": "half",
           "tier": 2,
-          "price_sek": 1045,
           "valid_from": "2026-09-07",
-          "valid_until": "2027-02-14"
+          "valid_until": "2027-02-14",
+          "price": 1045,
+          "currency": "SEK"
         },
         {
           "distance": "half",
           "tier": 3,
-          "price_sek": 1195,
           "valid_from": "2027-02-15",
-          "valid_until": "2027-08-21"
+          "valid_until": "2027-08-21",
+          "price": 1195,
+          "currency": "SEK"
         }
       ],
       "capacity_status": {
-        "status": "open",
-        "wording": "Anmälan öppen – 1 045,00 kr, 'Ökar till 1 195,00 kr den 2027-02-15'",
-        "first_detected": "2026-10-14"
+        "status": "sold_out",
+        "wording": "The organizer marks the 2027 half marathon sold out.",
+        "first_detected": "2026-12-26"
       },
-      "registration_url": "https://events.marathongruppen.se/8ca268887b77af349904",
-      "badge": "registering",
-      "headline": "Registration open — 1,045 SEK until 14 Feb 2027, then 1,195 SEK until race day (21 Aug 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-02-14",
-        "label": "Price rises 1,045 → 1,195 SEK"
-      },
-      "notes": [
-        "Earlier price steps: 895 SEK ran 25 Aug–6 Sep 2026, then 1,045 SEK (official price ladder, stockholmhalfmarathon.se).",
-        "Finisher T-shirt is included; you can choose a medal plus T-shirt or donate the equivalent value to Löparakademin (registration page)."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
-          "field": "race_day",
-          "source_url": "https://stockholmhalfmarathon.se/om-loppet-2027/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "field": "capacity_status",
+          "source_url": "https://stockholmhalfmarathon.se/",
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "race_day",
-          "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
-          "fetched_at": "2026-11-10T08:09:25+01:00"
+          "source_url": "https://stockholmhalfmarathon.se/om-loppet-2027/",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://stockholmhalfmarathon.se/om-loppet-2027/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://stockholmhalfmarathon.se/om-loppet-2027/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://stockholmhalfmarathon.se/om-loppet-2027/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
-          "fetched_at": "2026-11-10T08:09:25+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
-          "fetched_at": "2026-11-10T08:09:25+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
-          "fetched_at": "2026-11-10T08:09:25+01:00"
+          "fetched_at": "2026-12-26T00:25:04+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "The 21 August 2027 half marathon is sold out.",
+      "notes": [],
+      "badge": "sold_out",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-08-21",
+        "label": "Race day"
+      }
     },
     {
       "slug": "midnattsloppet",
@@ -256,147 +220,141 @@
           "start_time": "21:40"
         }
       ],
-      "registration_opens": {
-        "date": "2026-11-01",
-        "time": null,
-        "note": "'Registration opens 1/11!' on the event page (no time stated); the registration page lists the Stockholm 10/5 km race with a 'Sign up' button as of 2026-11-02, and the start-fee page lists 1 November as the first price date."
-      },
+      "registration_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "10K",
           "tier": 1,
-          "price_sek": 549,
           "valid_from": "2026-11-01",
-          "valid_until": "2026-11-30"
+          "valid_until": "2026-11-30",
+          "price": 549,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 2,
-          "price_sek": 599,
           "valid_from": "2026-12-01",
           "valid_until": "not announced",
-          "valid_until_note": "Start-fee page: 'Datum för kommande priser meddelas senare' — the end of this step is not published."
+          "price": 599,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 3,
-          "price_sek": 649,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 649,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 4,
-          "price_sek": 699,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 699,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 5,
-          "price_sek": 799,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 799,
+          "currency": "SEK"
         },
         {
           "distance": "5K",
           "tier": 1,
-          "price_sek": 549,
           "valid_from": "2026-11-01",
-          "valid_until": "2026-11-30"
+          "valid_until": "2026-11-30",
+          "price": 549,
+          "currency": "SEK"
         },
         {
           "distance": "5K",
           "tier": 2,
-          "price_sek": 599,
           "valid_from": "2026-12-01",
           "valid_until": "not announced",
-          "valid_until_note": "Start-fee page: 'Datum för kommande priser meddelas senare' — the end of this step is not published."
+          "price": 599,
+          "currency": "SEK"
         },
         {
           "distance": "5K",
           "tier": 3,
-          "price_sek": 699,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 699,
+          "currency": "SEK"
         },
         {
           "distance": "5K",
           "tier": 4,
-          "price_sek": 749,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 749,
+          "currency": "SEK"
         },
         {
           "distance": "5K",
           "tier": 5,
-          "price_sek": 799,
           "valid_from": "not announced",
           "valid_until": "not announced",
-          "valid_until_note": "Listed under 'Kommande priser – Datum meddelas senare' on the start-fee page; dates not published."
+          "price": 799,
+          "currency": "SEK"
         }
       ],
-      "price_tiers_note": "midnattsloppet.com/startavgifter 'Startavgifter 2027': 549 SEK from 1 Nov, 599 SEK from 1 Dec 2026; later steps are listed without dates.",
       "capacity_status": {
         "status": "open",
-        "wording": "Registration page lists 'Stockholm 10/5 km' (14/8) with a 'Sign up' button; start-fee page 'Startavgifter 2027' shows prices from 1 November",
+        "wording": "Stockholm 10K/5K offers a sign-up link.",
         "first_detected": "2026-11-02"
       },
-      "registration_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
-      "badge": "registering",
-      "headline": "Registration open since 1 Nov 2026 — 549 SEK until 30 Nov 2026, then 599 SEK (10K and 5K); later steps undated.",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2026-11-30",
-        "label": "Price rises 549 → 599 SEK (10K and 5K)"
+      "registration_opens": {
+        "date": "2026-11-01",
+        "time": null
       },
-      "notes": [
-        "Later price steps are published without dates ('Datum meddelas senare'): 10K 649 → 699 → 799 SEK, 5K 699 → 749 → 799 SEK (midnattsloppet.com/startavgifter).",
-        "Race day 14 Aug 2027: 10K starts 21:10, 5K starts 21:40 (event page); the 2027 event page lists no 21K, so the earlier 21K entry was dropped."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://midnattsloppet.com/en/midnattsloppet-stockholm/",
-          "fetched_at": "2026-11-10T08:09:35+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://midnattsloppet.com/en/midnattsloppet-stockholm/",
-          "fetched_at": "2026-11-10T08:09:35+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://midnattsloppet.com/en/midnattsloppet-stockholm/",
-          "fetched_at": "2026-11-10T08:09:35+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://midnattsloppet.com/startavgifter/",
-          "fetched_at": "2026-11-10T08:09:39+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://midnattsloppet.com/startavgifter/",
-          "fetched_at": "2026-11-10T08:09:39+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
-          "field": "capacity_status",
-          "source_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
-          "fetched_at": "2026-11-10T08:09:43+01:00"
+          "field": "registration_opens",
+          "source_url": "https://www.mynewsdesk.com/se/midnattsloppet-nordic-ab/pressreleases/loeparglaedje-och-gemenskap-foerenar-tusentals-midnattsloppet-laddar-foer-2027-3475028",
+          "fetched_at": "2026-12-26T00:26:39+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
-          "fetched_at": "2026-11-10T08:09:43+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Registration costs 599 SEK for the 5K or 10K on 14 August 2027.",
+      "notes": [
+        "The organizer lists further price increases without dates."
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-08-14",
+        "label": "Race day"
+      }
     },
     {
       "slug": "lidingoloppet",
@@ -406,7 +364,9 @@
       "race_day": "2027-09-25",
       "distances": [
         "30K",
-        "15K"
+        "15K",
+        "10K",
+        "4K"
       ],
       "race_days": [
         {
@@ -422,110 +382,179 @@
           "bucket": "other",
           "date": "2027-09-25",
           "start_time": null
+        },
+        {
+          "distance": "10K",
+          "label": "10K",
+          "bucket": "10k",
+          "date": "2027-09-26",
+          "start_time": null
+        },
+        {
+          "distance": "4K",
+          "label": "4K",
+          "bucket": "other",
+          "date": "2027-09-26",
+          "start_time": null
         }
       ],
-      "registration_opens": "not announced",
-      "registration_opens_note": "Registration for 2027 is already open; the opening date is not published on the sources checked.",
+      "registration_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
+      "location": "Lidingö",
       "price_tiers": [
         {
           "distance": "30K",
           "tier": 1,
-          "price_sek": 1095,
-          "valid_until": "2027-04-30"
+          "valid_until": "2027-04-30",
+          "price": 1095,
+          "currency": "SEK"
         },
         {
           "distance": "30K",
           "tier": 2,
-          "price_sek": 1195,
-          "valid_until": "2027-06-30"
+          "valid_until": "2027-06-30",
+          "price": 1195,
+          "currency": "SEK"
         },
         {
           "distance": "30K",
           "tier": 3,
-          "price_sek": 1295,
-          "valid_until": "2027-08-25"
+          "valid_until": "2027-08-25",
+          "price": 1295,
+          "currency": "SEK"
         },
         {
           "distance": "30K",
           "tier": 4,
-          "price_sek": 1395,
-          "valid_until": "2027-09-25"
+          "valid_until": "2027-09-25",
+          "price": 1395,
+          "currency": "SEK"
         },
         {
           "distance": "15K",
           "tier": 1,
-          "price_sek": 765,
-          "valid_until": "2027-04-30"
+          "valid_until": "2027-04-30",
+          "price": 765,
+          "currency": "SEK"
         },
         {
           "distance": "15K",
           "tier": 2,
-          "price_sek": 835,
-          "valid_until": "2027-06-30"
+          "valid_until": "2027-06-30",
+          "price": 835,
+          "currency": "SEK"
         },
         {
           "distance": "15K",
           "tier": 3,
-          "price_sek": 895,
-          "valid_until": "2027-08-25"
+          "valid_until": "2027-08-25",
+          "price": 895,
+          "currency": "SEK"
         },
         {
           "distance": "15K",
           "tier": 4,
-          "price_sek": 995,
-          "valid_until": "2027-09-25"
+          "valid_until": "2027-09-25",
+          "price": 995,
+          "currency": "SEK"
+        },
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 525,
+          "currency": "SEK",
+          "valid_until": "2027-04-30"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "price": 555,
+          "currency": "SEK",
+          "valid_until": "2027-06-30"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "price": 595,
+          "currency": "SEK",
+          "valid_until": "2027-08-25"
+        },
+        {
+          "distance": "10K",
+          "tier": 4,
+          "price": 645,
+          "currency": "SEK",
+          "valid_until": "2027-09-26"
+        },
+        {
+          "distance": "4K",
+          "tier": 1,
+          "price": 315,
+          "currency": "SEK",
+          "valid_until": "2027-04-30"
+        },
+        {
+          "distance": "4K",
+          "tier": 2,
+          "price": 335,
+          "currency": "SEK",
+          "valid_until": "2027-06-30"
+        },
+        {
+          "distance": "4K",
+          "tier": 3,
+          "price": 350,
+          "currency": "SEK",
+          "valid_until": "2027-08-25"
+        },
+        {
+          "distance": "4K",
+          "tier": 4,
+          "price": 400,
+          "currency": "SEK",
+          "valid_until": "2027-09-26"
         }
       ],
       "capacity_status": {
         "status": "open",
-        "wording": "Registration page lists 'TCS Lidingöloppet 30 2027 25/9' and 'TCS Lidingöloppet 15 2027 25/9'",
+        "wording": "All four events are selectable on the registration form.",
         "first_detected": "2026-10-14"
       },
-      "registration_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
-      "badge": "registering",
-      "headline": "Registration open — 30K 1,095 SEK and 15K 765 SEK until 30 Apr 2027, then 1,195 / 835 SEK; opening date not published.",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-04-30",
-        "label": "Price rises 765 → 835 SEK (15K) and 1,095 → 1,195 SEK (30K)"
-      },
-      "notes": [
-        "The 30K for the 2026 edition sold out; the organizer's news item of 28 Sep 2026 is headlined 'Slutsåld tremil' (lidingoloppet.se home page).",
-        "Prices come in four date-based tiers, valid until 30 Apr, 30 Jun, 25 Aug and 25 Sep 2027; the opening date of 2027 registration is not published."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
-          "fetched_at": "2026-11-10T08:09:45+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
-          "fetched_at": "2026-11-10T08:09:45+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.lidingoloppet.se/hem/om-anmalan",
-          "fetched_at": "2026-11-10T08:09:43+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
-          "fetched_at": "2026-11-10T08:09:45+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.lidingoloppet.se/",
-          "fetched_at": "2026-11-10T08:11:22+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
-          "fetched_at": "2026-11-10T08:09:45+01:00"
+          "fetched_at": "2026-12-26T00:24:58+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1",
+          "fetched_at": "2026-12-26T00:24:58+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.lidingoloppet.se/hem/om-anmalan",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         }
       ],
-      "location": "Lidingö"
+      "headline": "Registration is open for the 30K and 15K on 25 September 2027 and the 10K and 4K on 26 September.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-05-01",
+        "label": "30K fee rises from 1095 to 1195 SEK; 15K fee rises from 765 to 835 SEK; 10K fee rises from 525 to 555 SEK; 4K fee rises from 315 to 335 SEK"
+      }
     },
     {
       "slug": "kungsholmen-runt",
@@ -555,77 +584,67 @@
           "start_time_note": "first start group"
         }
       ],
-      "registration_opens": "not announced",
-      "registration_opens_note": "Registration for 2027 is already open; the opening date is not published.",
+      "registration_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "half",
           "tier": "places 501-2000",
-          "price_sek": 499,
-          "coop_member_price_sek": 399,
           "valid_until": "not announced",
-          "valid_until_note": "Capacity-based tier (\"Plats 501-2000\"), not date-based; no end date is published."
+          "price": 499,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": "places 501-2000",
-          "price_sek": 399,
-          "coop_member_price_sek": 299,
           "valid_until": "not announced",
-          "valid_until_note": "Capacity-based tier (\"Plats 501-2000\"), not date-based; no end date is published."
+          "price": 399,
+          "currency": "SEK"
         }
       ],
-      "price_tiers_note": "Fees are tiered by number of entries, not by date; the next tier's price is not published.",
       "capacity_status": {
         "status": "open",
-        "wording": "Fee table 'Plats 501-2000'; registration form offers Milen and Halvmaraton (2027-05-08)",
+        "wording": "The invitation links to its active registration form.",
         "first_detected": "2026-10-14"
       },
-      "registration_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
-      "badge": "registering",
-      "headline": "Registration open — 10K 399 SEK and half 499 SEK at the current tier (places 501–2000); the next tier price and date are not published.",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-05-08",
-        "label": "Race day: Kungsholmen Runt"
-      },
-      "notes": [
-        "Fees depend on how many places are taken (capacity-based tiers), not on dates; the next tier's price is not published.",
-        "COOP members pay less: 10K 299 SEK and half 399 SEK in the current tier, via campaign code on the invitation page."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
-          "fetched_at": "2026-11-10T08:09:47+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
-          "fetched_at": "2026-11-10T08:09:49+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "distances",
-          "source_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
-          "fetched_at": "2026-11-10T08:09:49+01:00"
+          "source_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
-          "fetched_at": "2026-11-10T08:09:47+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "capacity_status",
-          "source_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
-          "fetched_at": "2026-11-10T08:09:49+01:00"
+          "source_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
-          "fetched_at": "2026-11-10T08:09:49+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Registration for 8 May 2027 costs 399 SEK for the 10K or 499 SEK for the half marathon at the advertised entry level.",
+      "notes": [
+        "The organizer prices this entry level by places 501–2,000. COOP members pay 299 SEK for the 10K or 399 SEK for the half."
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-05-08",
+        "label": "Race day"
+      }
     },
     {
       "slug": "hasselbyloppet",
@@ -646,99 +665,99 @@
           "start_time_note": "preliminary"
         }
       ],
-      "registration_opens": {
-        "date": "2026-10-11",
-        "time": null,
-        "note": "News post 'Anmälan till Hässelbyloppet 2027 ÖPPEN' dated 2026-10-11."
-      },
+      "registration_url": "https://events.marathongruppen.se/hasselbyloppet",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "10K",
           "tier": 1,
-          "price_sek": 325,
           "valid_from": "2026-10-11",
-          "valid_until": "2026-10-25"
+          "valid_until": "2026-10-25",
+          "price": 325,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 2,
-          "price_sek": 395,
           "valid_from": "2026-10-26",
-          "valid_until": "2027-05-02"
+          "valid_until": "2027-05-02",
+          "price": 395,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 3,
-          "price_sek": 445,
           "valid_from": "2027-05-03",
-          "valid_until": "2027-08-08"
+          "valid_until": "2027-08-08",
+          "price": 445,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 4,
-          "price_sek": 495,
           "valid_from": "2027-08-09",
-          "valid_until": "2027-09-26"
+          "valid_until": "2027-09-26",
+          "price": 495,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 5,
-          "price_sek": 575,
           "valid_from": "2027-09-27",
-          "valid_until": "2027-10-03"
+          "valid_until": "2027-10-03",
+          "price": 575,
+          "currency": "SEK"
         }
       ],
-      "price_tiers_note": "Adult prices; youth 14-18: 195 SEK (250 SEK in race week).",
       "capacity_status": {
         "status": "open",
-        "wording": "Anmälan öppen – 395,00 kr, 'Ökar till 445,00 kr den 2027-05-03'",
+        "wording": "Registration is open on the organizer’s booking platform.",
         "first_detected": "2026-10-14"
       },
-      "registration_url": "https://events.marathongruppen.se/hasselbyloppet",
-      "badge": "registering",
-      "headline": "Registration open — 395 SEK until 2 May 2027, then 445 SEK (10K, 3 Oct 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-05-02",
-        "label": "Price rises 395 → 445 SEK"
+      "registration_opens": {
+        "date": "2026-10-11",
+        "time": null
       },
-      "notes": [
-        "Three further steps follow: 445 SEK from 3 May 2027, 495 SEK from 9 Aug 2027, 575 SEK from 27 Sep 2027 (event page).",
-        "Youth aged 14–18 pay 195 SEK, rising to 250 SEK in race week."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://events.marathongruppen.se/hasselbyloppet",
-          "fetched_at": "2026-11-10T08:09:30+01:00"
+          "fetched_at": "2026-12-26T00:25:07+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://events.marathongruppen.se/hasselbyloppet",
-          "fetched_at": "2026-11-10T08:09:30+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://hasselbyloppet.se/",
-          "fetched_at": "2026-11-10T08:11:23+01:00"
+          "fetched_at": "2026-12-26T00:25:07+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://events.marathongruppen.se/hasselbyloppet",
-          "fetched_at": "2026-11-10T08:09:30+01:00"
+          "fetched_at": "2026-12-26T00:25:07+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://events.marathongruppen.se/hasselbyloppet",
-          "fetched_at": "2026-11-10T08:09:30+01:00"
+          "fetched_at": "2026-12-26T00:25:07+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/hasselbyloppet",
-          "fetched_at": "2026-11-10T08:09:30+01:00"
+          "fetched_at": "2026-12-26T00:25:07+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://hasselbyloppet.se/",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Enter the 3 October 2027 10K for 395 SEK through 2 May, before the fee rises to 445 SEK.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-05-03",
+        "label": "10K fee rises from 395 to 445 SEK"
+      }
     },
     {
       "slug": "premiarmilen",
@@ -770,151 +789,136 @@
           "start_time_note": "preliminary"
         }
       ],
-      "registration_opens": {
-        "date": "2026-05-25",
-        "time": null,
-        "note": "Start date of price Period 1 (25/5 – 7/6) for both races on the official 'Prisstegen 2027'."
-      },
-      "price_tiers": [
-        {
-          "distance": "10K",
-          "tier": 1,
-          "price_sek": 395,
-          "valid_from": "2026-05-25",
-          "valid_until": "2026-06-07"
-        },
-        {
-          "distance": "10K",
-          "tier": 2,
-          "price_sek": 495,
-          "valid_from": "2026-06-08",
-          "valid_until": "2026-11-01"
-        },
-        {
-          "distance": "10K",
-          "tier": 3,
-          "price_sek": 595,
-          "valid_from": "2026-11-02",
-          "valid_until": "2027-04-03"
-        },
-        {
-          "distance": "half",
-          "tier": 1,
-          "price_sek": 495,
-          "valid_from": "2026-05-25",
-          "valid_until": "2026-06-07"
-        },
-        {
-          "distance": "half",
-          "tier": 2,
-          "price_sek": 595,
-          "valid_from": "2026-06-08",
-          "valid_until": "2026-11-01"
-        },
-        {
-          "distance": "half",
-          "tier": 3,
-          "price_sek": 695,
-          "valid_from": "2026-11-02",
-          "valid_until": "2027-04-04"
-        },
-        {
-          "distance": "half",
-          "tier": 4,
-          "price_sek": 795,
-          "valid_from": "2027-04-05",
-          "valid_until": "2027-04-24"
-        }
-      ],
-      "capacity_status": {
-        "status": "open",
-        "wording": "Premiärmilen: Anmälan öppen – 595,00 kr (no further increase listed); Premiärhalvan: Anmälan öppen – 695,00 kr, 'Ökar till 795,00 kr den 2027-04-05'",
-        "first_detected": "2026-10-14"
-      },
       "registration_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
       "registration_urls": {
         "10K": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
         "half": "https://events.marathongruppen.se/6b8a2540a8ef886750bf"
       },
-      "badge": "registering",
-      "headline": "Registration open — Premiärmilen 595 SEK until race day (3 Apr 2027); Premiärhalvan 695 SEK until 4 Apr 2027, then 795 SEK.",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-04-03",
-        "label": "Race day: Premiärmilen (Premiärhalvan follows 24 Apr 2027)"
-      },
-      "notes": [
-        "Different race days: Premiärmilen 3 Apr 2027, Premiärhalvan 24 Apr 2027.",
-        "Premiärhalvan has a further step to 795 SEK from 5 Apr 2027 (official price ladder)."
+      "location": "Stockholm",
+      "price_tiers": [
+        {
+          "distance": "10K",
+          "tier": 1,
+          "valid_from": "2026-05-25",
+          "valid_until": "2026-06-07",
+          "price": 395,
+          "currency": "SEK"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "valid_from": "2026-06-08",
+          "valid_until": "2026-11-01",
+          "price": 495,
+          "currency": "SEK"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "valid_from": "2026-11-02",
+          "valid_until": "2027-04-03",
+          "price": 595,
+          "currency": "SEK"
+        },
+        {
+          "distance": "half",
+          "tier": 1,
+          "valid_from": "2026-05-25",
+          "valid_until": "2026-06-07",
+          "price": 495,
+          "currency": "SEK"
+        },
+        {
+          "distance": "half",
+          "tier": 2,
+          "valid_from": "2026-06-08",
+          "valid_until": "2026-11-01",
+          "price": 595,
+          "currency": "SEK"
+        },
+        {
+          "distance": "half",
+          "tier": 3,
+          "valid_from": "2026-11-02",
+          "valid_until": "2027-04-04",
+          "price": 695,
+          "currency": "SEK"
+        },
+        {
+          "distance": "half",
+          "tier": 4,
+          "valid_from": "2027-04-05",
+          "valid_until": "2027-04-24",
+          "price": 795,
+          "currency": "SEK"
+        }
       ],
+      "capacity_status": {
+        "status": "open",
+        "wording": "Both events offer open registration.",
+        "first_detected": "2026-10-14"
+      },
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
-          "source_url": "https://stockholmmarathon.se/premiarmilen/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "race_day",
           "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
-          "fetched_at": "2026-11-10T08:09:27+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
-          "fetched_at": "2026-11-10T08:09:29+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
-          "fetched_at": "2026-11-10T08:09:27+01:00"
+          "fetched_at": "2026-12-26T00:25:09+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
+          "fetched_at": "2026-12-26T00:25:09+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
+          "fetched_at": "2026-12-26T00:25:09+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
-          "fetched_at": "2026-11-10T08:09:29+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://stockholmmarathon.se/premiarmilen/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://stockholmmarathon.se/premiarmilen/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
-          "fetched_at": "2026-11-10T08:09:27+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
-          "fetched_at": "2026-11-10T08:09:29+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
-          "fetched_at": "2026-11-10T08:09:27+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
-          "fetched_at": "2026-11-10T08:09:29+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://events.marathongruppen.se/acf9545de3114ebef5bf",
-          "fetched_at": "2026-11-10T08:09:27+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
-          "fetched_at": "2026-11-10T08:09:29+01:00"
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://events.marathongruppen.se/6b8a2540a8ef886750bf",
+          "fetched_at": "2026-12-26T00:25:12+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://stockholmmarathon.se/premiarmilen/",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://stockholmmarathon.se/premiarhalvan/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "The 3 April 2027 10K costs 595 SEK and the 24 April half marathon costs 695 SEK through 4 April.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-04-03",
+        "label": "Race day"
+      }
     },
     {
       "slug": "tjejmilen",
@@ -932,113 +936,99 @@
           "bucket": "10k",
           "date": "2027-09-04",
           "start_time": "12:00",
-          "start_time_note": "first start (Haku event page); start time per group not yet published on tjejmilen.se"
+          "start_time_note": "preliminary"
         }
       ],
-      "registration_opens": {
-        "date": "2026-08-31",
-        "time": null,
-        "note": "Start of the first price period ('31 aug – 13 Sept', Early Bird) on tjejmilen.se; the site does not state an opening time."
-      },
+      "registration_url": "https://events.marathongruppen.se/tjejmilen",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "10K",
           "tier": 1,
-          "price_sek": 450,
           "valid_from": "2026-08-31",
-          "valid_until": "2026-09-13"
+          "valid_until": "2026-09-13",
+          "price": 450,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 2,
-          "price_sek": 595,
           "valid_from": "2026-09-14",
-          "valid_until": "2027-01-13"
+          "valid_until": "2027-01-13",
+          "price": 595,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 3,
-          "price_sek": 645,
           "valid_from": "2027-01-14",
-          "valid_until": "2027-03-14"
+          "valid_until": "2027-03-14",
+          "price": 645,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 4,
-          "price_sek": 745,
           "valid_from": "2027-03-15",
-          "valid_until": "2027-06-20"
+          "valid_until": "2027-06-20",
+          "price": 745,
+          "currency": "SEK"
         },
         {
           "distance": "10K",
           "tier": 5,
-          "price_sek": 845,
           "valid_from": "2027-06-21",
-          "valid_until": "2027-09-04"
+          "valid_until": "2027-09-04",
+          "price": 845,
+          "currency": "SEK"
         }
       ],
       "capacity_status": {
         "status": "open",
-        "wording": "Anmälan öppen – 595,00 kr, 'Ökar till 645,00 kr den 2027-01-14'",
-        "first_detected": "2026-10-19",
-        "last_confirmed": "2026-11-12"
+        "wording": "The Stockholm 10K is open for registration.",
+        "first_detected": "2026-10-19"
       },
-      "registration_url": "https://events.marathongruppen.se/tjejmilen",
-      "badge": "registering",
-      "headline": "Registration open — 595 SEK until 13 Jan 2027, then 645 SEK (race day 4 Sep 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-01-13",
-        "label": "Price rises 595 → 645 SEK"
-      },
-      "notes": [
-        "Five date-based price steps: 450 → 595 → 645 → 745 → 845 SEK (tjejmilen.se); the 845 SEK step runs 21 Jun – 4 Sep 2027.",
-        "New for 2027: the price is the same with or without timing (tjejmilen.se).",
-        "Start groups 3A, 4 and 5 are sold out; 3B is still offered for runners who want group 3 (tjejmilen.se, start-group section)."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://events.marathongruppen.se/tjejmilen",
-          "fetched_at": "2026-11-12T00:02:47+01:00"
+          "fetched_at": "2026-12-26T00:25:14+01:00"
         },
         {
           "field": "distances",
-          "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
           "source_url": "https://events.marathongruppen.se/tjejmilen",
-          "fetched_at": "2026-11-12T00:02:47+01:00"
+          "fetched_at": "2026-12-26T00:25:14+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://events.marathongruppen.se/tjejmilen",
-          "fetched_at": "2026-11-12T00:02:47+01:00"
+          "fetched_at": "2026-12-26T00:25:14+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/tjejmilen",
-          "fetched_at": "2026-11-12T00:02:47+01:00"
+          "fetched_at": "2026-12-26T00:25:14+01:00"
         },
         {
-          "field": "notes",
+          "field": "race_day",
           "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "The 4 September 2027 10K costs 595 SEK through 13 January, then 645 SEK.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-01-14",
+        "label": "10K fee rises from 595 to 645 SEK"
+      }
     },
     {
       "slug": "varruset-stockholm",
@@ -1047,78 +1037,133 @@
       "official_url": "https://varruset.se/stockholm-2/",
       "race_day": "2027-05-20",
       "distances": [
-        "5K"
+        "5K",
+        "2.5K"
       ],
       "race_days": [
         {
           "distance": "5K",
           "label": "5K",
-          "event_name": "Vårruset Stockholm",
           "bucket": "5k",
           "date": "2027-05-20",
-          "start_time": "18:30"
+          "start_time": null
+        },
+        {
+          "distance": "2.5K",
+          "label": "2.5K",
+          "bucket": "other",
+          "date": "2027-05-20",
+          "start_time": null
         }
       ],
-      "registration_opens": "not announced",
+      "registration_url": "https://events.marathongruppen.se/varruset-stockholm",
+      "location": "Stockholm",
       "price_tiers": [
         {
           "distance": "5K",
           "tier": 1,
-          "price_sek": 495,
-          "valid_until": "not announced",
-          "valid_until_note": "Haku listing for 'Vårruset Stockholm - Individuell' (status 'Kommer snart') shows 495 SEK with no dates; tier boundaries are not published."
+          "price": 345,
+          "currency": "SEK",
+          "valid_until": "2027-01-27"
+        },
+        {
+          "distance": "5K",
+          "tier": 2,
+          "price": 420,
+          "currency": "SEK",
+          "valid_until": "2027-04-05"
+        },
+        {
+          "distance": "5K",
+          "tier": 3,
+          "price": 495,
+          "currency": "SEK",
+          "valid_until": "2027-05-03"
+        },
+        {
+          "distance": "5K",
+          "tier": 4,
+          "price": 570,
+          "currency": "SEK",
+          "valid_until": "2027-05-20"
+        },
+        {
+          "distance": "2.5K",
+          "tier": 1,
+          "price": 345,
+          "currency": "SEK",
+          "valid_until": "2027-01-27"
+        },
+        {
+          "distance": "2.5K",
+          "tier": 2,
+          "price": 420,
+          "currency": "SEK",
+          "valid_until": "2027-04-05"
+        },
+        {
+          "distance": "2.5K",
+          "tier": 3,
+          "price": 495,
+          "currency": "SEK",
+          "valid_until": "2027-05-03"
+        },
+        {
+          "distance": "2.5K",
+          "tier": 4,
+          "price": 570,
+          "currency": "SEK",
+          "valid_until": "2027-05-20"
         }
       ],
       "capacity_status": {
-        "status": "upcoming",
-        "wording": "Haku event page 'Vårruset Stockholm 2027 – torsdag 20 maj 2027 18:30': option status 'Kommer snart' (not open yet), 495,00 kr",
-        "first_detected": "2026-11-02"
+        "status": "open",
+        "wording": "Registration is open for individuals and picnic teams.",
+        "first_detected": "2026-12-26"
       },
-      "registration_url": "https://events.marathongruppen.se/varruset-stockholm",
-      "badge": "opens_soon",
-      "headline": "Race day 20 May 2027 (18:30) is listed but registration is listed as 'Kommer snart' (not open); opening date and price steps not announced.",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-05-20",
-        "label": "Race day: Vårruset"
-      },
-      "notes": [
-        "Opening date and price-step dates for 2027 are not published; the 495 SEK on the Haku listing is a single undated figure (Haku event page).",
-        "varruset.se/stockholm still shows only the 2026 edition (19 May 2026); the 2027 date comes from the Haku registration page."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
-          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
-          "fetched_at": "2026-11-10T08:09:34+01:00"
+          "source_url": "https://varruset.se/stockholm/",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "distances",
-          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
-          "fetched_at": "2026-11-10T08:09:34+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
-          "fetched_at": "2026-11-10T08:09:34+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
-          "fetched_at": "2026-11-10T08:09:34+01:00"
-        },
-        {
-          "field": "registration_opens",
           "source_url": "https://varruset.se/stockholm/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/varruset-stockholm",
-          "fetched_at": "2026-11-10T08:09:34+01:00"
+          "fetched_at": "2026-12-26T00:25:17+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
+          "fetched_at": "2026-12-26T00:25:17+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://events.marathongruppen.se/varruset-stockholm",
+          "fetched_at": "2026-12-26T00:25:17+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://varruset.se/wp-content/uploads/VR2027-prisstege-V2-Vaxjo_Vanersborg_Stockholm.png",
+          "fetched_at": "2026-12-26T00:27:41+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Individual entry for 20 May 2027 costs 345 SEK through 27 January, then 420 SEK.",
+      "notes": [
+        "The organizer gives 18:30 as the first start. The race offers a 2.5K route and an officially measured 5K."
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-01-28",
+        "label": "5K fee rises from 345 to 420 SEK; 2.5K fee rises from 345 to 420 SEK"
+      }
     },
     {
       "slug": "blodomloppet-stockholm",
@@ -1138,7 +1183,7 @@
           "bucket": "5k",
           "date": "2027-06-02",
           "end_date": "2027-06-03",
-          "date_note": "Stockholm is listed as '2 & 3 juni 2027'; which distance runs on which day is not published."
+          "date_note": "Both distances are offered across the two-day event."
         },
         {
           "distance": "10K",
@@ -1147,70 +1192,92 @@
           "bucket": "10k",
           "date": "2027-06-02",
           "end_date": "2027-06-03",
-          "date_note": "Stockholm is listed as '2 & 3 juni 2027'; which distance runs on which day is not published."
+          "date_note": "Both distances are offered across the two-day event."
         }
       ],
-      "registration_opens": "not announced",
+      "registration_url": "https://blodomloppet.se/vara-lopp/stockholm/#anmalningsinfo",
+      "location": "Stockholm",
       "price_tiers": [
         {
-          "distance": "5K/10K",
+          "distance": "5K",
           "tier": 1,
-          "price_sek": "not announced",
-          "valid_until": "not announced",
-          "valid_until_note": "The Stockholm page's fee table is flagged 'informationen kommer att uppdateras inför 2027' and is not treated as 2027 pricing."
+          "price": 380,
+          "currency": "SEK",
+          "valid_until": "2027-05-26"
+        },
+        {
+          "distance": "5K",
+          "tier": 2,
+          "price": 480,
+          "currency": "SEK",
+          "valid_until": "not announced"
+        },
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 380,
+          "currency": "SEK",
+          "valid_until": "2027-05-26"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "price": 480,
+          "currency": "SEK",
+          "valid_until": "not announced"
         }
       ],
       "capacity_status": {
-        "status": "upcoming",
-        "wording": "Stockholm page 'Välkommen till Blodomloppet 2027!': 'Anmälan öppnar om några veckor.' (no date)",
-        "first_detected": "2026-11-02"
+        "status": "open",
+        "wording": "The organizer provides separate entry forms for both Stockholm dates.",
+        "first_detected": "2026-12-26"
       },
-      "registration_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-      "badge": "opens_soon",
-      "headline": "Race days 2–3 Jun 2027 are listed but registration is not open; opening date and 2027 prices not announced.",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-06-02",
-        "label": "Race day: Blodomloppet"
+      "registration_opens": {
+        "date": "2026-11-11",
+        "time": null
       },
-      "notes": [
-        "Stockholm page lists the 2027 race days as 2 & 3 June 2027 (Dam/herr 5K, Dam/herr 10K, Lilla Blodomloppet); per-distance days are not published.",
-        "Organizer text says registration opens 'om några veckor' (Swedish, undated) and that the fee information will be updated for 2027; no opening date or 2027 prices are published.",
-        "Blodomloppet is held in 24 cities; only the Stockholm edition is tracked here."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-          "fetched_at": "2026-11-10T08:09:51+01:00"
+          "fetched_at": "2026-12-26T00:25:01+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://blodomloppet.se/anmalan-ar-oppen-samma-pris-i-hela-sverige/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Choose 2 or 3 June 2027 and enter the 5K or 10K for 380 SEK through 26 May.",
+      "notes": [
+        "Individual entry rises to 480 SEK on 27 May. Team registration closes on 26 May."
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-05-27",
+        "label": "5K fee rises from 380 to 480 SEK; 10K fee rises from 380 to 480 SEK"
+      }
     },
     {
       "slug": "run-for-pride",
@@ -1228,76 +1295,80 @@
           "label": "5K",
           "bucket": "5k",
           "date": "2027-05-20",
-          "start_time": null
+          "start_time": "17:30"
         },
         {
           "distance": "10K",
           "label": "10K",
           "bucket": "10k",
           "date": "2027-05-20",
-          "start_time": null
+          "start_time": "17:30"
         }
       ],
-      "registration_opens": "not announced",
+      "registration_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+      "location": "Stockholm",
       "price_tiers": [
         {
-          "distance": "5K/10K",
+          "distance": "5K",
           "tier": 1,
-          "price_sek": "not announced",
+          "price": 595,
+          "currency": "SEK",
+          "valid_until": "not announced"
+        },
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 595,
+          "currency": "SEK",
           "valid_until": "not announced"
         }
       ],
-      "price_tiers_note": "runforpride.se still lists 545 kr tickets, but its ticket section and sign-up link are still 2026 content; no 2027 prices are published, so none are carried over.",
       "capacity_status": {
-        "status": "upcoming",
-        "wording": "Organizer heading 'Thursday May 20th 2027'; the ticket link (mittlopp.se …/runforpride2026) answers 'Ooops… inget arrangemang att anmäla sig till'",
-        "first_detected": "2026-10-19"
+        "status": "open",
+        "wording": "MittLopp offers individual entries for both races.",
+        "first_detected": "2026-12-26"
       },
-      "registration_url": "https://runforpride.se/startsida-en/",
-      "badge": "opens_soon",
-      "headline": "Race day 20 May 2027 announced; registration opening date and prices not announced.",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-05-20",
-        "label": "Race day: Run for Pride"
-      },
-      "notes": [
-        "The date comes from the heading of runforpride.se/startsida-en; the page body and ticket section below it still read as 2026 content.",
-        "The sign-up link on the page (MittLopp group 'runforpride2026') currently has no event to register for (MittLopp), so registration is treated as not open."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
-          "source_url": "https://runforpride.se/startsida-en/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
         },
         {
           "field": "distances",
-          "source_url": "https://runforpride.se/startsida-en/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://runforpride.se/startsida-en/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://runforpride.se/startsida-en/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/runforpride2026",
-          "fetched_at": "2026-11-10T08:11:24+01:00"
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
         },
         {
           "field": "registration_url",
-          "source_url": "https://runforpride.se/startsida-en/",
-          "fetched_at": "2026-11-10T08:12:00+01:00"
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://mittlopp.se/anm/run-for-pride-2027/happy-runner-5km",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://mittlopp.se/anm/run-for-pride-2027/running-diva-10km?lang=sv",
+          "fetched_at": "2026-12-26T00:26:19+01:00"
         }
       ],
-      "location": "Stockholm"
+      "headline": "Register for the 5K or 10K on 20 May 2027 for 595 SEK.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-05-20",
+        "label": "Race day"
+      }
     },
     {
       "slug": "uppsala-marathon",
@@ -1333,107 +1404,98 @@
           "start_time": "10:00"
         }
       ],
-      "registration_opens": {
-        "date": "2026-10-16",
-        "time": "00:00",
-        "note": "Per distance on RaceID: half marathon 2026-10-16, marathon and relay 2026-10-17 (registration_starts_at 00:00).",
-        "per_distance": {
-          "half": "2026-10-16",
-          "marathon": "2026-10-17",
-          "relay": "2026-10-17"
-        }
-      },
+      "registration_url": "https://raceid.com/sv/races/15398/about",
+      "location": "Uppsala",
       "price_tiers": [
         {
           "distance": "marathon",
           "tier": 1,
-          "price_sek": 910,
+          "price": 910,
+          "currency": "SEK",
           "valid_from": "2026-08-31",
           "valid_until": "2027-10-10"
         },
         {
           "distance": "half",
           "tier": 1,
-          "price_sek": 710,
+          "price": 710,
+          "currency": "SEK",
           "valid_from": "2026-08-31",
           "valid_until": "2027-10-10"
         },
         {
           "distance": "relay",
           "tier": 1,
-          "price_sek": 2000,
+          "price": 2000,
+          "currency": "SEK",
           "valid_from": "2026-10-17",
-          "valid_until": "2027-10-10",
-          "note": "per team (up to 4 runners)"
+          "valid_until": "2027-10-10"
         }
       ],
-      "price_tiers_note": "RaceID lists one price period per distance ending 2027-10-10 (also the registration end date); no dated price increase is published.",
       "capacity_status": {
         "status": "open",
-        "wording": "'Anmälan till Uppsala Marathon 2027 är nu öppen.' (uppsalamarathon.se); RaceID: allow_registration true, registration_starts_at passed for all three distances",
+        "wording": "RaceID enables registration for this edition.",
         "first_detected": "2026-10-19"
       },
-      "registration_url": "https://raceid.com/sv/races/15398/about",
-      "badge": "registering",
-      "headline": "Registration open — marathon 910 SEK, half marathon 710 SEK, relay 2,000 SEK per team; no price increase published (registration closes 10 Oct 2027).",
-      "next_deadline": {
-        "type": "race_day",
-        "date": "2027-10-16",
-        "label": "Race day: Uppsala Marathon"
+      "registration_opens": {
+        "date": "2026-10-16",
+        "time": "00:00",
+        "per_distance": {
+          "half": "2026-10-16",
+          "marathon": "2026-10-17",
+          "relay": "2026-10-17"
+        }
       },
-      "notes": [
-        "Registration opened in two steps: half marathon 16 Oct 2026, marathon and relay 17 Oct 2026 (RaceID).",
-        "RaceID lists capacity of 2,000 (marathon), 3,000 (half) and 150 (relay teams); the participants-count endpoint shows 508 registered on 10 Nov 2026 (453 on 2 Nov 2026).",
-        "Start times in RaceID changed since the previous check: marathon and relay 10:00, half 11:00 (previously 09:30 / 11:30). Held in Uppsala; the relay is filed under the \"other\" calendar feed."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.uppsalamarathon.se/",
-          "fetched_at": "2026-11-10T08:09:53+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://api.raceid.com/api/v2/web/races/15398",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
-          "field": "capacity_status",
-          "source_url": "https://api.raceid.com/api/v1/web/races/15398/participants-count",
-          "fetched_at": "2026-11-10T08:09:57+01:00"
+          "field": "registration_url",
+          "source_url": "https://raceid.com/sv/races/15398/about",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.uppsalamarathon.se/",
-          "fetched_at": "2026-11-10T08:09:53+01:00"
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
           "field": "registration_url",
-          "source_url": "https://api.raceid.com/api/v2/web/races/15398",
-          "fetched_at": "2026-11-10T08:09:56+01:00"
+          "source_url": "https://www.uppsalamarathon.se/",
+          "fetched_at": "2026-12-26T00:24:59+01:00"
         }
       ],
-      "location": "Uppsala"
+      "headline": "Registration for 16 October 2027 costs 910 SEK for the marathon, 710 SEK for the half or 2,000 SEK per relay team.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2027-10-16",
+        "label": "Race day"
+      }
     },
     {
       "slug": "hostrusket",
@@ -1453,8 +1515,8 @@
           "label": "10K",
           "bucket": "10k",
           "date": "2027-11-13",
-          "start_time": "09:15",
-          "start_time_note": "event start shown on the Haku page; per-distance start times not published"
+          "start_time": "13:00",
+          "start_time_note": "approximate first start"
         },
         {
           "distance": "half",
@@ -1462,22 +1524,18 @@
           "bucket": "half",
           "date": "2027-11-13",
           "start_time": "09:15",
-          "start_time_note": "event start shown on the Haku page; per-distance start times not published"
+          "start_time_note": "approximate first start"
         },
         {
           "distance": "marathon",
           "label": "42.2K",
           "bucket": "marathon",
           "date": "2027-11-13",
-          "start_time": "09:15",
-          "start_time_note": "event start shown on the Haku page; per-distance start times not published"
+          "start_time": "09:30",
+          "start_time_note": "approximate first start"
         }
       ],
-      "registration_opens": {
-        "date": "not announced",
-        "time": null,
-        "note": "Registration was already open on 12 Nov 2026 (hostrusket.se: \"Anmälan är öppen\"); the opening date is not published."
-      },
+      "registration_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
       "price_tiers": [
         {
           "distance": "10K",
@@ -1491,6 +1549,20 @@
           "tier": 2,
           "price": 495,
           "currency": "SEK",
+          "valid_until": "2027-09-27"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "price": 595,
+          "currency": "SEK",
+          "valid_until": "2027-10-27"
+        },
+        {
+          "distance": "10K",
+          "tier": 4,
+          "price": 645,
+          "currency": "SEK",
           "valid_until": "2027-11-13"
         },
         {
@@ -1505,6 +1577,20 @@
           "tier": 2,
           "price": 595,
           "currency": "SEK",
+          "valid_until": "2027-09-27"
+        },
+        {
+          "distance": "half",
+          "tier": 3,
+          "price": 695,
+          "currency": "SEK",
+          "valid_until": "2027-10-27"
+        },
+        {
+          "distance": "half",
+          "tier": 4,
+          "price": 795,
+          "currency": "SEK",
           "valid_until": "2027-11-13"
         },
         {
@@ -1518,65 +1604,75 @@
           "distance": "marathon",
           "tier": 2,
           "price": 595,
+          "currency": "SEK",
+          "valid_until": "2027-09-27"
+        },
+        {
+          "distance": "marathon",
+          "tier": 3,
+          "price": 695,
+          "currency": "SEK",
+          "valid_until": "2027-10-27"
+        },
+        {
+          "distance": "marathon",
+          "tier": 4,
+          "price": 795,
           "currency": "SEK",
           "valid_until": "2027-11-13"
         }
       ],
       "capacity_status": {
         "status": "open",
-        "wording": "Haku event page: 'Anmälan öppen' for 10km, Halvmaraton and Maraton; 'Ökar till … kr den 2027-04-28'",
+        "wording": "All three distances offer open registration.",
         "first_detected": "2026-11-12"
       },
-      "registration_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-      "badge": "registering",
-      "headline": "Registration open — 10K 395 SEK, half and marathon 495 SEK until 27 Apr 2027, then 495 / 595 SEK (race day 13 Nov 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-04-27",
-        "label": "Price rises 395 → 495 SEK (10K), 495 → 595 SEK (half, marathon)"
-      },
-      "notes": [
-        "Run on Norra Djurgården in Stockholm; the 10K, half marathon and marathon start at 09:15 per the Haku page (first start).",
-        "Price steps after 27 Apr 2027 are not published; the Haku page lists one increase (10K 395 → 495, half and marathon 495 → 595 SEK, effective 28 Apr 2027).",
-        "The 2026 edition is already finished (hostrusket.se: \"Höstrusket 2026 är i mål\"); the next one is the 13 Nov 2027 edition."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
-          "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "source_url": "https://hostrusket.se/10-kilometer/",
+          "fetched_at": "2026-12-26T00:30:43+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://hostrusket.se/10-kilometer/",
+          "fetched_at": "2026-12-26T00:30:43+01:00"
         },
         {
           "field": "race_day",
-          "source_url": "https://hostrusket.se/",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
+          "fetched_at": "2026-12-26T00:25:20+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "fetched_at": "2026-12-26T00:25:20+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "fetched_at": "2026-12-26T00:25:20+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "fetched_at": "2026-12-26T00:25:20+01:00"
         },
         {
           "field": "registration_url",
-          "source_url": "https://hostrusket.se/",
-          "fetched_at": "2026-11-12T00:00:59+01:00"
+          "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
+          "fetched_at": "2026-12-26T00:25:20+01:00"
         }
-      ]
+      ],
+      "headline": "Enter by 27 April 2027 for 395 SEK for the 10K or 495 SEK for the half marathon or marathon.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-04-28",
+        "label": "10K fee rises from 395 to 495 SEK; half fee rises from 495 to 595 SEK; marathon fee rises from 495 to 595 SEK"
+      }
     },
     {
       "slug": "winter-run-stockholm",
@@ -1595,108 +1691,133 @@
           "label": "5K",
           "bucket": "5k",
           "date": "2027-01-30",
-          "start_time": "16:00",
-          "start_time_note": "event start shown on the Haku page; per-distance start times not published"
+          "start_time": "17:00",
+          "start_time_note": "preliminary first start"
         },
         {
           "distance": "10K",
           "label": "10K",
           "bucket": "10k",
           "date": "2027-01-30",
-          "start_time": "16:00",
-          "start_time_note": "event start shown on the Haku page; per-distance start times not published"
+          "start_time": "18:00",
+          "start_time_note": "preliminary first start"
         }
       ],
-      "registration_opens": {
-        "date": "not announced",
-        "time": null,
-        "note": "Registration was already open on 12 Nov 2026 (Haku: \"Anmälan öppen\"); the opening date is not published."
-      },
+      "registration_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
       "price_tiers": [
         {
           "distance": "10K",
           "tier": 1,
+          "price": 395,
+          "currency": "SEK",
+          "valid_until": "2026-10-11"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
           "price": 495,
           "currency": "SEK",
           "valid_until": "2026-11-30"
         },
         {
           "distance": "10K",
-          "tier": 2,
+          "tier": 3,
           "price": 595,
+          "currency": "SEK",
+          "valid_until": "2027-01-11"
+        },
+        {
+          "distance": "10K",
+          "tier": 4,
+          "price": 695,
           "currency": "SEK",
           "valid_until": "2027-01-30"
         },
         {
           "distance": "5K",
           "tier": 1,
+          "price": 395,
+          "currency": "SEK",
+          "valid_until": "2026-10-11"
+        },
+        {
+          "distance": "5K",
+          "tier": 2,
           "price": 495,
           "currency": "SEK",
           "valid_until": "2026-11-30"
         },
         {
           "distance": "5K",
-          "tier": 2,
+          "tier": 3,
           "price": 595,
+          "currency": "SEK",
+          "valid_until": "2027-01-11"
+        },
+        {
+          "distance": "5K",
+          "tier": 4,
+          "price": 695,
           "currency": "SEK",
           "valid_until": "2027-01-30"
         }
       ],
       "capacity_status": {
         "status": "open",
-        "wording": "Haku event page: 'Anmälan öppen' for Winterrun 10km and 5km; 'Ökar till 595,00 kr den 2026-12-01'",
+        "wording": "The 5K and 10K are open for registration.",
         "first_detected": "2026-11-12"
       },
-      "registration_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-      "badge": "registering",
-      "headline": "Registration open — 495 SEK until 30 Nov 2026, then 595 SEK (5K and 10K; race day 30 Jan 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2026-11-30",
-        "label": "Price rises 495 → 595 SEK"
-      },
-      "notes": [
-        "5K runners aged 18 and under pay 300 SEK; the adult price is 495 SEK (Haku page).",
-        "A 1.3 km children's class (ages 7–11) at Skansen costs 200 SEK and is not tracked as a distance.",
-        "The course winds through Skansen and Djurgården in Stockholm; the 2027 price after the step (595 SEK) has no further dated increase on the page."
-      ],
+      "registration_opens": "not announced",
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0",
-          "fetched_at": "2026-11-12T00:01:29+01:00"
+          "fetched_at": "2026-12-26T00:25:23+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
+          "fetched_at": "2026-12-26T00:25:23+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
+          "fetched_at": "2026-12-26T00:25:23+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
+          "fetched_at": "2026-12-26T00:25:23+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-11-12T00:01:34+01:00"
+          "fetched_at": "2026-12-26T00:25:23+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-26T00:30:44+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-26T00:30:44+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://s3.amazonaws.com/hakuapps/prod/c8abbf690be89a3cce4c0fdfda4d00f7947ac575.png?1789378586",
+          "fetched_at": "2026-12-26T00:31:00+01:00"
         }
-      ]
+      ],
+      "headline": "Adult entry for the 30 January 2027 5K or 10K costs 595 SEK through 11 January, then 695 SEK.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-01-12",
+        "label": "10K fee rises from 595 to 695 SEK; 5K fee rises from 595 to 695 SEK"
+      }
     },
     {
       "slug": "vasteras-marathon",
@@ -1733,11 +1854,7 @@
           "start_time": "14:30"
         }
       ],
-      "registration_opens": {
-        "date": "2026-05-12",
-        "time": "00:00",
-        "note": "RaceID registration_starts_at 2026-05-12 00:00 for all three distances; the first price tier is dated from 2026-05-13."
-      },
+      "registration_url": "https://raceid.com/sv/races/15113/about",
       "price_tiers": [
         {
           "distance": "marathon",
@@ -1761,14 +1878,14 @@
           "price": 600,
           "currency": "SEK",
           "valid_from": "2026-10-28",
-          "valid_until": "2027-03-31"
+          "valid_until": "2026-12-11"
         },
         {
           "distance": "marathon",
           "tier": 4,
           "price": 700,
           "currency": "SEK",
-          "valid_from": "2027-04-01",
+          "valid_from": "2026-12-12",
           "valid_until": "2027-04-30"
         },
         {
@@ -1793,14 +1910,14 @@
           "price": 550,
           "currency": "SEK",
           "valid_from": "2026-10-28",
-          "valid_until": "2027-03-31"
+          "valid_until": "2027-03-30"
         },
         {
           "distance": "half",
           "tier": 4,
           "price": 600,
           "currency": "SEK",
-          "valid_from": "2027-04-01",
+          "valid_from": "2027-03-31",
           "valid_until": "2027-04-30"
         },
         {
@@ -1825,141 +1942,420 @@
           "price": 450,
           "currency": "SEK",
           "valid_from": "2026-10-28",
-          "valid_until": "2027-03-31"
+          "valid_until": "2027-03-30"
         },
         {
           "distance": "10K",
           "tier": 4,
           "price": 500,
           "currency": "SEK",
-          "valid_from": "2027-04-01",
+          "valid_from": "2027-03-31",
           "valid_until": "2027-04-30"
         }
       ],
       "capacity_status": {
         "status": "open",
-        "wording": "RaceID: allow_registration true, registration until 2027-04-30; website 'Anmälan' button open. Capacity 1,000 places per distance (RaceID race_qty).",
+        "wording": "RaceID enables registration for this edition.",
         "first_detected": "2026-11-12"
       },
-      "registration_url": "https://raceid.com/sv/races/15113/about",
-      "badge": "registering",
-      "headline": "Registration open — marathon 600, half 550, 10K 450 SEK until 31 Mar 2027, then 700 / 600 / 500 SEK (race day 1 May 2027).",
-      "next_deadline": {
-        "type": "price_bump",
-        "date": "2027-03-31",
-        "label": "Price rises 600 → 700 SEK (marathon), 550 → 600 SEK (half), 450 → 500 SEK (10K)"
+      "registration_opens": {
+        "date": "2026-05-12",
+        "time": "00:00"
       },
-      "notes": [
-        "Four date-based price steps per distance; the earlier steps ended 2 Sep and 27 Oct 2026 (RaceID prices).",
-        "The website's price table is headed by participant counts (500–2,000) with the same four prices; RaceID lists them with dates, and the dated RaceID values are used here.",
-        "RaceID participants-count shows 1,158 registered across all distances on 12 Nov 2026; capacity is 1,000 places per distance."
-      ],
       "sources": [
         {
           "field": "race_day",
           "source_url": "https://api.raceid.com/api/v2/web/races/15113",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://vasterasmarathon.se/",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://api.raceid.com/api/v2/web/races/15113",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://api.raceid.com/api/v2/web/races/15113",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://api.raceid.com/api/v2/web/races/15113",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://api.raceid.com/api/v2/web/races/15113",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://api.raceid.com/api/v2/web/races/15113",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "registration_url",
-          "source_url": "https://vasterasmarathon.se/",
-          "fetched_at": "2026-11-12T00:01:06+01:00"
+          "source_url": "https://raceid.com/sv/races/15113/about",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         }
-      ]
+      ],
+      "headline": "The 1 May 2027 marathon costs 700 SEK, and the half marathon and 10K cost 550 and 450 SEK through 30 March.",
+      "notes": [
+        "RaceID lists 31 March as the first day of the 600 SEK half marathon and 500 SEK 10K fees."
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-03-31",
+        "label": "half fee rises from 550 to 600 SEK; 10K fee rises from 450 to 500 SEK"
+      }
     },
     {
       "slug": "lidingoloppet-varmilen",
       "name": "Lidingöloppet Vårmilen",
       "location": "Lidingö",
-      "edition_year": "not announced",
+      "edition_year": 2027,
       "official_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
-      "race_day": "not announced",
+      "race_day": "2027-04-17",
       "distances": [
         "10K",
         "5K"
       ],
-      "race_days": [],
-      "registration_opens": "not announced",
+      "race_days": [
+        {
+          "distance": "10K",
+          "label": "10K",
+          "bucket": "10k",
+          "date": "2027-04-17",
+          "start_time": "11:00"
+        },
+        {
+          "distance": "5K",
+          "label": "5K",
+          "bucket": "5k",
+          "date": "2027-04-17",
+          "start_time": "11:25"
+        }
+      ],
+      "registration_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2",
       "price_tiers": [
         {
-          "distance": "10K/5K",
+          "distance": "5K",
           "tier": 1,
-          "price": "not announced",
+          "price": 200,
           "currency": "SEK",
-          "valid_until": "not announced",
-          "valid_until_note": "The organizer fee page still lists the 2026 edition (race day 2026-04-24); those prices are not used for 2027."
+          "valid_until": "2027-02-28"
+        },
+        {
+          "distance": "5K",
+          "tier": 2,
+          "price": 300,
+          "currency": "SEK",
+          "valid_until": "2027-03-31"
+        },
+        {
+          "distance": "5K",
+          "tier": 3,
+          "price": 325,
+          "currency": "SEK",
+          "valid_until": "2027-04-16"
+        },
+        {
+          "distance": "5K",
+          "tier": 4,
+          "price": 375,
+          "currency": "SEK",
+          "valid_until": "2027-04-17"
+        },
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 300,
+          "currency": "SEK",
+          "valid_until": "2027-02-28"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "price": 400,
+          "currency": "SEK",
+          "valid_until": "2027-03-31"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "price": 450,
+          "currency": "SEK",
+          "valid_until": "2027-04-16"
+        },
+        {
+          "distance": "10K",
+          "tier": 4,
+          "price": 500,
+          "currency": "SEK",
+          "valid_until": "2027-04-17"
         }
       ],
       "capacity_status": {
-        "status": "upcoming",
-        "wording": "lidingoloppet.se Vårmilen pages show only the 2026 edition (fees 'till och med 2026-04-24'); no 2027 date or registration is published.",
-        "first_detected": "2026-11-12"
+        "status": "open",
+        "wording": "Vårmilen 2027 is selectable on the entry form.",
+        "first_detected": "2026-12-26"
       },
-      "registration_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
-      "badge": "opens_soon",
-      "headline": "Next edition not announced yet — the organizer pages still show the 24 Apr 2026 race; no 2027 date, opening or prices are published.",
-      "next_deadline": "not announced",
-      "notes": [
-        "Loppkartan lists 24 Apr 2027 for Vårmilen but also a registration close of 24 Apr 2026, so the date is unconfirmed and not used.",
-        "Offers 5K and 10K on forest roads on Lidingö and counts as seeding for the TCS Lidingöloppet (organizer page)."
-      ],
+      "registration_opens": "not announced",
       "sources": [
-        {
-          "field": "race_day",
-          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/vanliga-fragor/anmalningsavgifter",
-          "fetched_at": "2026-11-12T00:02:06+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
-          "fetched_at": "2026-11-12T00:02:05+01:00"
-        },
         {
           "field": "price_tiers",
           "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/vanliga-fragor/anmalningsavgifter",
-          "fetched_at": "2026-11-12T00:02:06+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
-          "fetched_at": "2026-11-12T00:02:05+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
-          "fetched_at": "2026-11-12T00:02:05+01:00"
+          "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
           "field": "race_day",
-          "source_url": "https://www.loppkartan.se/en/race-pages/varmilen/",
-          "fetched_at": "2026-11-12T00:01:56+01:00"
+          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/vanliga-fragor/anmalningsavgifter",
+          "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/startinformation",
+          "fetched_at": "2026-12-26T00:27:12+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/startinformation",
+          "fetched_at": "2026-12-26T00:27:12+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
         }
-      ]
+      ],
+      "headline": "Register for 17 April 2027 at 200 SEK for the 5K or 300 SEK for the 10K through 28 February.",
+      "notes": [],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-03-01",
+        "label": "5K fee rises from 200 to 300 SEK; 10K fee rises from 300 to 400 SEK"
+      }
+    },
+    {
+      "slug": "soder-runt",
+      "price_tiers": [
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 549,
+          "currency": "SEK",
+          "valid_until": "2027-01-06"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "price": 599,
+          "currency": "SEK",
+          "valid_until": "2027-05-14"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "price": 649,
+          "currency": "SEK",
+          "valid_until": "2027-06-04"
+        },
+        {
+          "distance": "10K",
+          "tier": 4,
+          "price": 699,
+          "currency": "SEK",
+          "valid_until": "2027-06-05"
+        }
+      ],
+      "capacity_status": {
+        "status": "open",
+        "wording": "The invitation offers online registration and RaceID enables entry.",
+        "first_detected": "2026-12-26"
+      },
+      "registration_opens": "not announced",
+      "sources": [
+        {
+          "field": "race_day",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://api.raceid.com/api/v2/web/races/15181",
+          "fetched_at": "2026-12-26T00:26:18+01:00"
+        }
+      ],
+      "headline": "Enter the 5 June 2027 10K for 549 SEK through 6 January, before the fee rises to 599 SEK.",
+      "notes": [
+        "The organizer offers race-day entry at 699 SEK if places remain."
+      ],
+      "name": "Söder Runt",
+      "location": "Stockholm",
+      "edition_year": 2027,
+      "official_url": "https://www.soderrunt.se/",
+      "registration_url": "https://raceid.com/sv/races/15181/about",
+      "race_day": "2027-06-05",
+      "distances": [
+        "10K"
+      ],
+      "race_days": [
+        {
+          "distance": "10K",
+          "label": "10K",
+          "bucket": "10k",
+          "date": "2027-06-05",
+          "start_time": "19:45",
+          "start_time_note": "preliminary first start"
+        }
+      ],
+      "badge": "price_hike_soon",
+      "next_deadline": {
+        "type": "price_bump",
+        "date": "2027-01-07",
+        "label": "10K fee rises from 549 to 599 SEK"
+      }
+    },
+    {
+      "slug": "nyarsloppet-vallentuna",
+      "price_tiers": [
+        {
+          "distance": "5K",
+          "tier": 1,
+          "price": 300,
+          "currency": "SEK",
+          "valid_until": "2026-12-01"
+        },
+        {
+          "distance": "5K",
+          "tier": 2,
+          "price": 350,
+          "currency": "SEK",
+          "valid_until": "2026-12-20"
+        },
+        {
+          "distance": "5K",
+          "tier": 3,
+          "price": 450,
+          "currency": "SEK",
+          "valid_until": "2026-12-31"
+        },
+        {
+          "distance": "10K",
+          "tier": 1,
+          "price": 300,
+          "currency": "SEK",
+          "valid_until": "2026-12-01"
+        },
+        {
+          "distance": "10K",
+          "tier": 2,
+          "price": 350,
+          "currency": "SEK",
+          "valid_until": "2026-12-20"
+        },
+        {
+          "distance": "10K",
+          "tier": 3,
+          "price": 450,
+          "currency": "SEK",
+          "valid_until": "2026-12-31"
+        }
+      ],
+      "capacity_status": {
+        "status": "open",
+        "wording": "The organizer allows online entries until the start.",
+        "first_detected": "2026-12-26"
+      },
+      "registration_opens": "not announced",
+      "sources": [
+        {
+          "field": "race_day",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T00:27:00+01:00"
+        }
+      ],
+      "headline": "Late entry costs 450 SEK for the 5K or 10K on 31 December 2026.",
+      "notes": [],
+      "name": "Nyårsloppet Vallentuna",
+      "location": "Vallentuna",
+      "edition_year": 2026,
+      "official_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+      "registration_url": "https://entrysystem.se/form/nyarsloppet2026/1",
+      "race_day": "2026-12-31",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "race_days": [
+        {
+          "distance": "5K",
+          "label": "5K",
+          "bucket": "5k",
+          "date": "2026-12-31",
+          "start_time": "11:00"
+        },
+        {
+          "distance": "10K",
+          "label": "10K",
+          "bucket": "10k",
+          "date": "2026-12-31",
+          "start_time": "12:00"
+        }
+      ],
+      "badge": "registering",
+      "next_deadline": {
+        "type": "race_day",
+        "date": "2026-12-31",
+        "label": "Race day"
+      }
     }
   ]
 }

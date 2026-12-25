@@ -27,18 +27,50 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:[Reg Opens Today] Uppsala Marathon 2027 (marathon & relay)
+SUMMARY:[Reg Opens Today] Uppsala Marathon (Uppsala) 2027
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-DTSTAMP:20261019T004728Z
+DTSTAMP:20261225T233206Z
 UID:uppsala-marathon-2027-reg-opens-2@race-sentinel-feeds
-CATEGORIES:Running,uppsala-marathon
-DESCRIPTION:Registration for the Uppsala Marathon (910 SEK) and the Marath
- on Relay (2\,000 SEK per team) 2027 opens on RaceID (registration_starts_a
- t 2026-10-17 00:00).\n\nSign up / registration: https://raceid.com/sv/race
- s/15398/about
+SEQUENCE:1
+DESCRIPTION:Registration opens for Uppsala Marathon (Uppsala) 2027 (marath
+ on\, relay).\n\nRegistration: https://raceid.com/sv/races/15398/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15398/about
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-25k-1@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 2.5K — 345 SEK through 2027-01-27\, th
+ en 420 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-st
+ ockholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-25k-2@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 2.5K — 420 SEK through 2027-04-05\, th
+ en 495 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-st
+ ockholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Lidingöloppet 15K (Saves ~70 SEK)
@@ -77,6 +109,51 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet 4K (Saves ~20 SEK)
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-4k-1@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 4K — 315 SEK through 2027-04-30\, then 335 SE
+ K.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGro
+ upId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 4K (Saves ~20 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-price-bump-25k-3@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 2.5K — 495 SEK through 2027-05-03\, th
+ en 570 SEK.\n\nRegistration: https://events.marathongruppen.se/varruset-st
+ ockholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Vårruset (Stockholm) 2.5K (Saves ~75 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Vårruset (Stockholm) 2.5K
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+DTSTAMP:20261225T233206Z
+UID:varruset-stockholm-2027-race-day-25k@race-sentinel-feeds
+DESCRIPTION:Vårruset (Stockholm) 2.5K 2027. \n\nRegistration: https://eve
+ nts.marathongruppen.se/varruset-stockholm
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/varruset-stockholm
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Lidingöloppet 15K (Saves ~60 SEK)
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
@@ -110,6 +187,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Lidingöloppet 30K (Saves ~100 SEK)
 TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet 4K (Saves ~15 SEK)
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-4k-2@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 4K — 335 SEK through 2027-06-30\, then 350 SE
+ K.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGro
+ upId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 4K (Saves ~15 SEK)
+TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -149,6 +243,23 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Price Bump in 48h] Lidingöloppet 4K (Saves ~50 SEK)
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-price-bump-4k-3@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 4K — 350 SEK through 2027-08-25\, then 400 SE
+ K.\n\nRegistration: https://enter.lidingoloppet.se/Web/Step1.aspx?EventGro
+ upId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Price Bump in 48h] Lidingöloppet 4K (Saves ~50 SEK)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Race Day] Lidingöloppet 15K
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
@@ -175,14 +286,24 @@ TRANSP:TRANSPARENT
 URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Race Day] Uppsala Marathon Relay
+SUMMARY:[Race Day] Lidingöloppet 4K
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261225T233206Z
+UID:lidingoloppet-2027-race-day-4k@race-sentinel-feeds
+DESCRIPTION:Lidingöloppet 4K 2027. \n\nRegistration: https://enter.liding
+ oloppet.se/Web/Step1.aspx?EventGroupId=1
+TRANSP:TRANSPARENT
+URL:https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Uppsala Marathon (Uppsala) Relay
 DTSTART;TZID=Europe/Stockholm:20271016T100000
-DTSTAMP:20261102T221128Z
+DTSTAMP:20261225T233206Z
 UID:uppsala-marathon-2027-race-day-relay@race-sentinel-feeds
-CATEGORIES:Running,uppsala-marathon
-DESCRIPTION:Uppsala Marathon 2027 – marathon relay (teams of up to 4). S
- tart 10:00 (RaceID).\n\nSign up / registration: https://raceid.com/sv/race
- s/15398/about
+SEQUENCE:1
+DESCRIPTION:Uppsala Marathon (Uppsala) Relay 2027. \n\nRegistration: https
+ ://raceid.com/sv/races/15398/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15398/about
 END:VEVENT
