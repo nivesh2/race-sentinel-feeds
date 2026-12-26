@@ -552,7 +552,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-05-01",
+        "date": "2027-04-30",
         "label": "30K fee rises from 1095 to 1195 SEK; 15K fee rises from 765 to 835 SEK; 10K fee rises from 525 to 555 SEK; 4K fee rises from 315 to 335 SEK"
       }
     },
@@ -755,7 +755,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-05-03",
+        "date": "2027-05-02",
         "label": "10K fee rises from 395 to 445 SEK"
       }
     },
@@ -1026,7 +1026,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-01-14",
+        "date": "2027-01-13",
         "label": "10K fee rises from 595 to 645 SEK"
       }
     },
@@ -1161,7 +1161,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-01-28",
+        "date": "2027-01-27",
         "label": "5K fee rises from 345 to 420 SEK; 2.5K fee rises from 345 to 420 SEK"
       }
     },
@@ -1275,7 +1275,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-05-27",
+        "date": "2027-05-26",
         "label": "5K fee rises from 380 to 480 SEK; 10K fee rises from 380 to 480 SEK"
       }
     },
@@ -1670,7 +1670,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-04-28",
+        "date": "2027-04-27",
         "label": "10K fee rises from 395 to 495 SEK; half fee rises from 495 to 595 SEK; marathon fee rises from 495 to 595 SEK"
       }
     },
@@ -1815,7 +1815,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-01-12",
+        "date": "2027-01-11",
         "label": "10K fee rises from 595 to 695 SEK; 5K fee rises from 595 to 695 SEK"
       }
     },
@@ -2001,7 +2001,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-03-31",
+        "date": "2027-03-30",
         "label": "half fee rises from 550 to 600 SEK; 10K fee rises from 450 to 500 SEK"
       }
     },
@@ -2139,7 +2139,7 @@
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-03-01",
+        "date": "2027-02-28",
         "label": "5K fee rises from 200 to 300 SEK; 10K fee rises from 300 to 400 SEK"
       }
     },
@@ -2239,7 +2239,7 @@
       "badge": "price_hike_soon",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-01-07",
+        "date": "2027-01-06",
         "label": "10K fee rises from 549 to 599 SEK"
       }
     },

@@ -374,7 +374,7 @@
       "headline": "Enter by 15 January 2027 for 30 EUR (5K), 40 EUR (10K), 55 EUR (half) or 60 EUR (25K) before each fee rises by 5 EUR.",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-01-16",
+        "date": "2027-01-15",
         "label": "All four individual entry fees rise by 5 EUR"
       },
       "notes": [
@@ -560,7 +560,7 @@
       "headline": "The 10K is open at 37 EUR through 28 February 2027. Registration for the 4.2K is closed.",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-03-01",
+        "date": "2027-02-28",
         "label": "10K price rises from 37 to 42 EUR"
       },
       "notes": [
@@ -726,7 +726,7 @@
       "headline": "Registration open — 5K 32 EUR and 10K 42 EUR until 31 Mar 2027, then 37 and 47 EUR.",
       "next_deadline": {
         "type": "price_bump",
-        "date": "2027-04-01",
+        "date": "2027-03-31",
         "label": "5K rises from 32 to 37 EUR and 10K from 42 to 47 EUR"
       },
       "notes": [

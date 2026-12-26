@@ -656,16 +656,22 @@ function tiersOf(r) {
   const t = val(r.price_tiers);
   return Array.isArray(t) ? t.map((x) => ({ price: Number(val(x.price ?? x.price_sek)), until: dateOf(x.valid_until), dist: x.distance })) : [];
 }
-function nextBump(r) {
-  const today = todayISO(), tiers = tiersOf(r);
-  for (let i = 0; i < tiers.length - 1; i++) {
-    const t = tiers[i], n = tiers[i + 1];
-    if (t.until && t.until >= today && (t.dist === n.dist || !t.dist)) {
-      const eff = new Date(t.until + "T12:00:00"); eff.setDate(eff.getDate() + 1);
-      return { date: eff.toISOString().slice(0, 10), from: t.price, to: n.price };
+// All price alerts use the last day at the lower price, including the detail sheet.
+function priceSteps(r) {
+  if (["closed", "sold_out"].includes(capStatus(r))) return [];
+  const previous = new Map(), steps = [];
+  for (const tier of tiersOf(r)) {
+    const prev = previous.get(tier.dist);
+    if (prev?.until && tier.price > prev.price) {
+      steps.push({ last: prev.until, from: prev.price, to: tier.price, dist: tier.dist });
     }
+    previous.set(tier.dist, tier);
   }
-  return null;
+  return steps.sort((a, b) => a.last.localeCompare(b.last));
+}
+function nextBump(r) {
+  const today = todayISO();
+  return priceSteps(r).find((step) => step.last >= today);
 }
 function capStatus(r) { const c = val(r.capacity_status); return String((c && typeof c === "object" ? c.status : c) || "").toLowerCase(); }
 // race_days comes either as [{distance,label,event_name,bucket,date,start_time}] or as {distance: date}
@@ -713,22 +719,23 @@ function badgeOf(r) {
   if (c === "sold_out") return "sold_out";
   if (c === "closed") return "closed";
   if (c === "upcoming") return "opens_soon";
-  if (b && daysUntil(b.date) <= 14) return "price_hike_soon";
+  if (b && daysUntil(b.last) + 1 <= 14) return "price_hike_soon";
   return "registering";
 }
 function deadlineOf(r) {
-  const nd = r.next_deadline;
-  if (nd && typeof nd === "object" && dateOf(nd.date)) {
-    const label = String(nd.label || "").replace(/\s*after this date\s*$/i, "");
-    // agent v3 dates a price_bump on the last day at the old price
-    return nd.type === "price_bump" ? { date: dateOf(nd.date), type: "price_bump", raw: label, label: label + " · last day at the current price" }
-      : { date: dateOf(nd.date), type: nd.type || "", raw: label, label };
-  }
-  const today = todayISO(), opens = dateOf(r.registration_opens), b = nextBump(r), c = capStatus(r);
+  const nd = r.next_deadline, date = dateOf(nd?.date), today = todayISO();
+  const label = String(nd?.label || "").replace(/\s*after this date\s*$/i, "");
+  if (date && date >= today && nd.type !== "price_bump")
+    return { date, type: nd.type || "", raw: label, label };
+  const opens = dateOf(r.registration_opens), c = capStatus(r);
   if (c === "upcoming" && opens && opens >= today) return { date: opens, type: "reg_opens", raw: "Registration opens", label: "Registration opens" };
-  if (b && c !== "sold_out") {
-    const last = new Date(new Date(b.date + "T12:00:00") - 864e5).toISOString().slice(0, 10);
-    const raw = b.from && b.to ? `Price rises ${b.from} → ${b.to} ${CUR}` : "Price rises";
+  const steps = priceSteps(r), next = steps.find((step) => step.last >= today);
+  // Older feeds sometimes dated the summary one day after the actual cutoff.
+  const summary = nd?.type === "price_bump" && date && !["sold_out", "closed"].includes(c);
+  const last = next?.last || (!steps.length && summary && date >= today && date);
+  if (last) {
+    const matches = summary && (date === last || dayNum(date) === dayNum(last) + 1);
+    const raw = matches && label ? label : next ? `Price rises ${next.from} → ${next.to} ${CUR}` : "Price rises";
     return { date: last, type: "price_bump", raw, label: raw + " · last day at the current price" };
   }
   const rd = raceDay(r); return rd && rd >= today ? { date: rd, type: "race_day", raw: "Race day", label: "Race day" } : null;
@@ -738,7 +745,7 @@ function headlineOf(r) {
   const c = capStatus(r), b = nextBump(r), tiers = tiersOf(r), opens = dateOf(r.registration_opens);
   if (c === "sold_out") return "Sold out for this edition.";
   if (c === "upcoming") return opens ? `Registration opens ${fmt(opens, { day: "numeric", month: "long" })}.` : "Registration not open yet.";
-  if (b) return `Registration open — ${b.from} ${CUR} until ${fmt(new Date(new Date(b.date + "T12:00:00") - 864e5).toISOString().slice(0, 10), { day: "numeric", month: "short" })}, then ${b.to} ${CUR}.`;
+  if (b) return `Registration open — ${b.from} ${CUR} until ${fmt(b.last, { day: "numeric", month: "short" })}, then ${b.to} ${CUR}.`;
   if (tiers.length) return `Registration open — from ${Math.min(...tiers.map((t) => t.price).filter(Boolean))} ${CUR}.`;
   return "Registration open.";
 }
@@ -780,12 +787,13 @@ function vibesOf(r) {
 // the soonest dated price jump where both tier prices are known; several distances jumping that day → "up to" the biggest saving
 function savingsOf(r) {
   const badge = badgeOf(r); if (badge === "sold_out" || badge === "closed") return null;
-  const today = todayISO(), tiers = tiersOf(r); let best = null;
-  for (let i = 0; i < tiers.length - 1; i++) {
-    const t = tiers[i], n = tiers[i + 1], amt = n.price - t.price;
-    if (!t.until || t.until < today || t.dist !== n.dist || !(amt > 0)) continue;
-    if (!best || t.until < best.last) best = { last: t.until, amt, upTo: false };
-    else if (t.until === best.last && amt !== best.amt) best = { last: t.until, amt: Math.max(amt, best.amt), upTo: true };
+  const today = todayISO(); let best = null;
+  for (const { last, from, to } of priceSteps(r)) {
+    if (last < today) continue;
+    if (best && last !== best.last) break;
+    const amt = to - from;
+    if (!best) best = { last, amt, upTo: false };
+    else if (amt !== best.amt) { best.amt = Math.max(amt, best.amt); best.upTo = true; }
   }
   if (!best) return null;
   const eff = new Date((dayNum(best.last) + 1) * 864e5).toISOString().slice(0, 10);
@@ -826,11 +834,8 @@ function comingEvents() {
     }
     const opens = dateOf(r.registration_opens);
     if (inWin(opens)) add(r, opens, "opens", "Registration opens", "", "registration opens");
-    const tiers = tiersOf(r);
-    for (let i = 0; i < tiers.length - 1; i++) {
-      const t = tiers[i], n = tiers[i + 1];
-      if (inWin(t.until) && (t.dist === n.dist || !t.dist) && n.price > t.price)
-        add(r, t.until, "price", "Price rise", `Price rises ${t.price} → ${n.price} ${CUR}${t.dist ? ` (${t.dist})` : ""} · last day at the current price`, `last day at ${t.price} ${CUR}`);
+    for (const { last, from, to, dist } of priceSteps(r)) {
+      if (inWin(last)) add(r, last, "price", "Price rise", `Price rises ${from} → ${to} ${CUR}${dist ? ` (${dist})` : ""} · last day at the current price`, `last day at ${from} ${CUR}`);
     }
     daysOf(r).forEach((d) => { if (inWin(d.date)) add(r, d.date, "race", "Race day", [d.label, d.time && d.time + " start"].filter(Boolean).join(" · "), "race day"); });
   });
