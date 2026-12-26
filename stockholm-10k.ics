@@ -306,6 +306,17 @@ TRIGGER:P0D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Race Day] Stadion Marathon Stockholm 10K
+DTSTART;TZID=Europe/Stockholm:20270109T100000
+DTSTAMP:20261226T233938Z
+UID:stadion-marathon-stockholm-2027-race-day-10k@race-sentinel-feeds
+DESCRIPTION:Stadion Marathon Stockholm 2027.\n\nRegistration: https://mitt
+ lopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=sv
+TRANSP:TRANSPARENT
+URL:https://mittlopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=
+ sv
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Winter Run Stockholm 10K (Saves ~100 SEK)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111

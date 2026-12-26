@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:29:33+01:00",
+  "generated_at": "2026-12-27T00:39:38+01:00",
   "city": "Berlin",
   "timezone": "Europe/Berlin",
   "currency": "EUR",
@@ -394,7 +394,7 @@
       "next_deadline": {
         "type": "price_bump",
         "date": "2027-01-15",
-        "label": "All four individual entry fees rise by 5 EUR"
+        "label": "5K 30 → 35 EUR / 10K 40 → 45 EUR / half marathon 55 → 60 EUR / 25K 60 → 65 EUR"
       },
       "notes": [
         "Every distance finishes inside Berlin’s Olympic Stadium, from the 5K to the full 25K. The stadium grounds also host a family festival.",
@@ -575,7 +575,7 @@
       "next_deadline": {
         "type": "price_bump",
         "date": "2027-02-28",
-        "label": "10K price rises from 37 to 42 EUR"
+        "label": "10K 37 → 42 EUR"
       },
       "notes": [
         "The 10K route passes through Berlin Zoo. Families can join the race festival on the forecourt of Charlottenburg Palace.",
@@ -742,7 +742,7 @@
       "next_deadline": {
         "type": "price_bump",
         "date": "2027-03-31",
-        "label": "5K rises from 32 to 37 EUR and 10K from 42 to 47 EUR"
+        "label": "5K 32 → 37 EUR / 10K 42 → 47 EUR"
       },
       "notes": [
         "Look out for monkeys and flamingos along the route through Tierpark Berlin. The park hosts a family festival on race weekend.",
@@ -1276,31 +1276,6 @@
       ],
       "sources": [
         {
-          "field": "distances",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
           "field": "official_url",
           "source_url": "https://www.berliner-silvesterlauf.de/",
           "fetched_at": "2026-12-26T00:25:00+01:00"
@@ -1316,21 +1291,11 @@
           "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
-          "field": "race_day",
-          "source_url": "https://www.berliner-silvesterlauf.de/",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
           "field": "edition_year",
           "source_url": "https://www.berliner-silvesterlauf.de/",
           "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
-          "field": "race_day",
-          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2026-12-26T00:27:26+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.berliner-silvesterlauf.de/",
           "fetched_at": "2026-12-26T00:25:00+01:00"
@@ -1349,6 +1314,41 @@
           "field": "notes",
           "source_url": "https://www.berliner-silvesterlauf.de/",
           "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.berliner-silvesterlauf.de/",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+          "fetched_at": "2026-12-27T00:35:29+01:00"
         }
       ],
       "location": "Berlin",

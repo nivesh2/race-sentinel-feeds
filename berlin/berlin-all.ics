@@ -504,8 +504,9 @@ SUMMARY:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~5 EU
  R)
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-DTSTAMP:20261111T224750Z
+DTSTAMP:20261226T233938Z
 UID:great-10k-berlin-2027-price-bump-10k-20270228@race-sentinel-feeds
+SEQUENCE:1
 DESCRIPTION:Berliner Morgenpost Great 10K 10K: 37 EUR is the last price th
  rough 28 Feb 2027\; it rises to 42 EUR the next day (saves ~5 EUR by regis
  tering now). Register: https://www.davengo.com/v3/event/register/berliner-
@@ -517,7 +518,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~
  5 EUR)
-TRIGGER:-PT15H
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -722,8 +723,9 @@ SUMMARY:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~5 EU
  R)
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
-DTSTAMP:20261111T224750Z
+DTSTAMP:20261226T233938Z
 UID:great-10k-berlin-2027-price-bump-10k-20270630@race-sentinel-feeds
+SEQUENCE:1
 DESCRIPTION:Berliner Morgenpost Great 10K 10K: 42 EUR is the last price th
  rough 30 Jun 2027\; it rises to 47 EUR the next day (saves ~5 EUR by regis
  tering now). Register: https://www.davengo.com/v3/event/register/berliner-
@@ -735,7 +737,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~
  5 EUR)
-TRIGGER:-PT15H
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -880,8 +882,9 @@ SUMMARY:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~8 EU
  R)
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-DTSTAMP:20261111T224750Z
+DTSTAMP:20261226T233938Z
 UID:great-10k-berlin-2027-price-bump-10k-20270926@race-sentinel-feeds
+SEQUENCE:1
 DESCRIPTION:Berliner Morgenpost Great 10K 10K: 47 EUR is the last price th
  rough 26 Sep 2027\; it rises to 55 EUR the next day (saves ~8 EUR by regis
  tering now). Register: https://www.davengo.com/v3/event/register/berliner-
@@ -893,7 +896,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Price Bump in 48h] Berliner Morgenpost Great 10K 10K (Saves ~
  8 EUR)
-TRIGGER:-PT15H
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

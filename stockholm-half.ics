@@ -156,6 +156,17 @@ TRANSP:TRANSPARENT
 URL:https://events.marathongruppen.se/8ca268887b77af349904
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Race Day] Stadion Marathon Stockholm 21.1K
+DTSTART;TZID=Europe/Stockholm:20270109T100000
+DTSTAMP:20261226T233938Z
+UID:stadion-marathon-stockholm-2027-race-day-half@race-sentinel-feeds
+DESCRIPTION:Stadion Marathon Stockholm 2027.\n\nRegistration: https://mitt
+ lopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=sv
+TRANSP:TRANSPARENT
+URL:https://mittlopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=
+ sv
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Västerås Marathon 21.1K (Saves ~50 SEK)
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
@@ -279,6 +290,18 @@ DESCRIPTION:Uppsala Marathon (Uppsala) 21.1K 2027. \n\nRegistration: https
  ://raceid.com/sv/races/15398/about
 TRANSP:TRANSPARENT
 URL:https://raceid.com/sv/races/15398/about
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Race Day] Täby Marathon & Half Marathon 21.1K
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+DTSTAMP:20261226T233938Z
+UID:taby-marathon-half-2027-race-day-half@race-sentinel-feeds
+DESCRIPTION:Täby Marathon & Half Marathon 2027. Start time is awaiting co
+ nfirmation.\n\nRegistration: https://mittlopp.se/anm/taby-halvmarathon-202
+ 7/halvmarathon?lang=sv
+TRANSP:TRANSPARENT
+URL:https://mittlopp.se/anm/taby-halvmarathon-2027/halvmarathon?lang=sv
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Price Bump in 48h] Höstrusket 21.1K (Saves ~100 SEK)
