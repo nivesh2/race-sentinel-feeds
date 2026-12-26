@@ -33,7 +33,9 @@
         "label": "Race day"
       },
       "notes": [
-        "The lottery ran from 1 October to 12 November 2026. Results were scheduled for 3 December 2026, with the 215 EUR fee payable only by selected runners."
+        "Start on Straße des 17. Juni between the Brandenburg Gate and Kleiner Stern. You pass through the gate on the way to the finish.",
+        "Your personal best or predicted time determines your start block. The course has a 6-hour, 15-minute time limit.",
+        "The 2027 lottery ran from 1 October to 12 November 2026. Selected runners pay 215 EUR."
       ],
       "sources": [
         {
@@ -92,11 +94,6 @@
           "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.generali-berlin-marathon.com/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
@@ -105,6 +102,16 @@
           "field": "race_days",
           "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
           "fetched_at": "2026-12-26T00:27:27+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2026-12-26T02:24:15+01:00"
         }
       ],
       "location": "Berlin",
@@ -147,7 +154,9 @@
         "label": "Race day"
       },
       "notes": [
-        "The lottery ran from 2 April to 28 May 2026, with results scheduled for 16 June and a standard fee of 89 EUR."
+        "The course has little elevation change. You start with a view of the Victory Column and finish at the Brandenburg Gate, with around 40 bands along the way.",
+        "Clothing drop-off requires advance booking. Runners without a bag booking receive a warm poncho at the finish.",
+        "The 2027 lottery ran from 2 April to 28 May 2026. The standard entry fee was 89 EUR."
       ],
       "sources": [
         {
@@ -206,11 +215,6 @@
           "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
@@ -219,6 +223,21 @@
           "field": "race_days",
           "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
           "fetched_at": "2026-12-26T00:27:27+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/course",
+          "fetched_at": "2026-12-26T02:23:38+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2026-12-26T02:24:15+01:00"
         }
       ],
       "location": "Berlin",
@@ -378,8 +397,8 @@
         "label": "All four individual entry fees rise by 5 EUR"
       },
       "notes": [
-        "The organizer announced open registration on 10 July 2026. Its exact opening date could not be verified.",
-        "Late entry is subject to availability."
+        "Every distance finishes inside Berlin’s Olympic Stadium, from the 5K to the full 25K. The stadium grounds also host a family festival.",
+        "The first S 25 took place in 1981. For 2027, the organizer expects the route to stay outside the city centre because of the A100 bridge closure."
       ],
       "sources": [
         {
@@ -423,17 +442,7 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://berlin-laeuft.de/s25berlin/teilnehmerinformationen/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
           "field": "registration_opens",
-          "source_url": "https://berlin-laeuft.de/blog/die-anmeldung-ist-geoffnet-sichere-dir-deinen-startplatz-fur-den-s-25-berlin-2027/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "notes",
           "source_url": "https://berlin-laeuft.de/blog/die-anmeldung-ist-geoffnet-sichere-dir-deinen-startplatz-fur-den-s-25-berlin-2027/",
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
@@ -446,6 +455,11 @@
           "field": "race_days",
           "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://berlin-laeuft.de/s25berlin/",
+          "fetched_at": "2026-12-26T02:25:20+01:00"
         }
       ],
       "location": "Berlin",
@@ -564,7 +578,8 @@
         "label": "10K price rises from 37 to 42 EUR"
       },
       "notes": [
-        "The organizer publishes a 4.2K fee schedule, but Davengo marks registration for that distance closed."
+        "The 10K route passes through Berlin Zoo. Families can join the race festival on the forecourt of Charlottenburg Palace.",
+        "There’s also a two-person relay, with each runner covering 5 km."
       ],
       "sources": [
         {
@@ -618,14 +633,14 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "notes",
+          "field": "race_days",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "race_days",
-          "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "field": "notes",
+          "source_url": "https://berlin-laeuft.de/great10k/",
+          "fetched_at": "2026-12-26T02:25:20+01:00"
         }
       ],
       "location": "Berlin",
@@ -730,8 +745,8 @@
         "label": "5K rises from 32 to 37 EUR and 10K from 42 to 47 EUR"
       },
       "notes": [
-        "Both distances run on both days. Saturday also has a second 5K run.",
-        "The organizer announced open registration on 12 September 2026. The exact opening date could not be verified."
+        "Look out for monkeys and flamingos along the route through Tierpark Berlin. The park hosts a family festival on race weekend.",
+        "The 5K and 10K run on both days. Saturday offers two separate 5K starts."
       ],
       "sources": [
         {
@@ -785,17 +800,7 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://berlin-laeuft.de/tierparklauf/anmeldung-fuer-tierparklauf-2027-geoeffnet/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
           "field": "race_day",
-          "source_url": "https://berlin-laeuft.de/tierparklauf/teilnehmerinformationen/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "notes",
           "source_url": "https://berlin-laeuft.de/tierparklauf/teilnehmerinformationen/",
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
@@ -807,6 +812,16 @@
         {
           "field": "race_days",
           "source_url": "https://berlin-laeuft.de/tierparklauf/teilnehmerinformationen/",
+          "fetched_at": "2026-12-26T00:29:33+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://berlin-laeuft.de/tierparklauf/",
+          "fetched_at": "2026-12-26T02:25:20+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
         }
       ],
@@ -915,8 +930,9 @@
         "label": "Race day"
       },
       "notes": [
-        "The organizer limits entries at each price level. It does not identify the active level.",
-        "The timed 5K starts at 14:15 on 22 May 2027, followed by the untimed 5K at 16:00 and the 10K at 17:45."
+        "The 10K takes runners through the Tiergarten. The event also welcomes walkers and Nordic walkers over 5K and 10K.",
+        "Choose the 14:15 start for a timed 5K or the 16:00 start to run without an official time.",
+        "Each fee level has a limited number of places. Check the booking page for the current fee."
       ],
       "sources": [
         {
@@ -965,11 +981,6 @@
           "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
           "field": "official_url",
           "source_url": "https://www.berliner-frauenlauf.de/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
@@ -980,11 +991,6 @@
           "fetched_at": "2026-12-26T00:27:26+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:26+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
           "fetched_at": "2026-12-26T00:24:59+01:00"
@@ -993,6 +999,21 @@
           "field": "race_days",
           "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
           "fetched_at": "2026-12-26T00:27:26+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berliner-frauenlauf.de/en/",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2026-12-26T02:27:02+01:00"
         }
       ],
       "location": "Berlin",
@@ -1072,8 +1093,9 @@
         "label": "Race day"
       },
       "notes": [
-        "Fee levels depend on remaining places. The organizer does not identify the active level.",
-        "On 31 July 2027 the 5K starts at 18:00 and the 10K starts at 19:00 and 20:45."
+        "The race starts and finishes on Kurfürstendamm near Kaiser Wilhelm Memorial Church. Live bands and cheering sections line the route through City West.",
+        "The 5K follows a straight course with a single turnaround. The 10K has two starts, at 19:00 and 20:45.",
+        "The price goes up when the first allocation sells out."
       ],
       "sources": [
         {
@@ -1122,11 +1144,6 @@
           "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
           "field": "official_url",
           "source_url": "https://www.berlin-citynight.de/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
@@ -1137,11 +1154,6 @@
           "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
-          "field": "notes",
-          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.berlin-citynight.de/en/registration/registration",
           "fetched_at": "2026-12-26T00:25:00+01:00"
@@ -1150,6 +1162,21 @@
           "field": "race_days",
           "source_url": "https://www.berlin-citynight.de/en/event/event-info",
           "fetched_at": "2026-12-26T00:27:27+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berlin-citynight.de/en/",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2026-12-26T02:27:02+01:00"
         }
       ],
       "location": "Berlin",
@@ -1244,8 +1271,8 @@
         "label": "Race day"
       },
       "notes": [
-        "The posted entry period ends on 30 December 2026, but the organizer marks every distance sold out.",
-        "The routes follow trails in Grunewald."
+        "The trails start near Mommsenstadion in Grunewald. The 6K climbs Teufelsberg, while the 10K takes on both Teufelsberg and Drachenberg.",
+        "Expect costumes on the course and a Berliner Pfannkuchen, a local doughnut, at the finish."
       ],
       "sources": [
         {
@@ -1270,11 +1297,6 @@
         },
         {
           "field": "price_tiers",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "notes",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
           "fetched_at": "2026-12-26T00:25:00+01:00"
         },
@@ -1317,6 +1339,16 @@
           "field": "race_days",
           "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
           "fetched_at": "2026-12-26T00:27:26+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.berliner-silvesterlauf.de/",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
         }
       ],
       "location": "Berlin",
@@ -1383,7 +1415,9 @@
       "badge": "registering",
       "headline": "Registration for 29 August 2027 is open at 64 EUR after the 59 EUR tier sold out.",
       "notes": [
-        "The organizer lists 70 EUR for late registration. The regular entry period runs through 18 August 2027."
+        "The first edition follows a flat out-and-back course along the Spree. Look for the Victory Column, Humboldt Forum and Rotes Rathaus.",
+        "The route loops around Engelbecken and turns back just short of Oberbaum Bridge.",
+        "Regular registration runs through 18 August 2027. The late entry fee is 70 EUR."
       ],
       "location": "Berlin",
       "sources": [
@@ -1438,14 +1472,19 @@
           "fetched_at": "2026-12-26T00:25:41+01:00"
         },
         {
-          "field": "notes",
+          "field": "race_days",
           "source_url": "https://www.summerhalf.de/en/registration/registration",
           "fetched_at": "2026-12-26T00:25:41+01:00"
         },
         {
-          "field": "race_days",
+          "field": "notes",
+          "source_url": "https://www.summerhalf.de/en/",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "notes",
           "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
+          "fetched_at": "2026-12-26T02:23:02+01:00"
         }
       ],
       "next_deadline": {
@@ -1487,7 +1526,8 @@
       "badge": "registering",
       "headline": "Enter the 5K by 24 September 2027 for 37 EUR. The race starts at 10:00 on 25 September.",
       "notes": [
-        "Collect your bib on Thursday or Friday at the Marathon Expo."
+        "Run the final kilometres of the marathon course on Saturday and cross the finish line at the Brandenburg Gate. The time limit is one hour from crossing the start line.",
+        "Collect your bib in person at the Marathon Expo on Thursday or Friday. There’s no Saturday pickup."
       ],
       "location": "Berlin",
       "sources": [
@@ -1542,14 +1582,14 @@
           "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
-          "field": "notes",
+          "field": "race_days",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
           "fetched_at": "2026-12-26T00:24:59+01:00"
         },
         {
-          "field": "race_days",
+          "field": "notes",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2026-12-26T02:23:03+01:00"
         }
       ],
       "next_deadline": {

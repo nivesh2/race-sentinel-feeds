@@ -94,10 +94,24 @@
           "field": "registration_opens",
           "source_url": "https://events.marathongruppen.se/cc5881137b11c9e139f9",
           "fetched_at": "2026-12-26T00:26:42+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://stockholmmarathon.se/start/lopare/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.mynewsdesk.com/se/stockholm_marathon/pressreleases/adidas-stockholm-marathon-2027-aer-slutsaalt-paa-rekordtid-3462095",
+          "fetched_at": "2026-12-26T02:25:20+01:00"
         }
       ],
       "headline": "The 29 May 2027 marathon is sold out.",
-      "notes": [],
+      "notes": [
+        "From Östermalm, the course follows the Kungsholmen waterfront and passes City Hall and the Royal Palace before taking in Djurgården and Södermalm.",
+        "You finish inside Stockholm Stadium, home of the 1912 Olympics. The medal design changes each year.",
+        "The 2027 race sold out for the fourth year running. Fewer than 4,000 places remained when entries reopened on 24 August 2026."
+      ],
       "badge": "sold_out",
       "next_deadline": {
         "type": "race_day",
@@ -183,10 +197,24 @@
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
           "fetched_at": "2026-12-26T00:25:04+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://stockholmhalfmarathon.se/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://events.marathongruppen.se/8ca268887b77af349904",
+          "fetched_at": "2026-12-26T02:24:17+01:00"
         }
       ],
       "headline": "The 21 August 2027 half marathon is sold out.",
-      "notes": [],
+      "notes": [
+        "The course starts and finishes by the Royal Palace, taking in Vasastan, Kungsholmen, the Old Town and Södermalm.",
+        "Head to Kungsträdgården for the post-race gathering.",
+        "Finishers can choose a medal and T-shirt or donate their value to Löparakademin."
+      ],
       "badge": "sold_out",
       "next_deadline": {
         "type": "race_day",
@@ -343,11 +371,23 @@
           "field": "capacity_status",
           "source_url": "https://registration.midnattsloppet.com/Web/Step1.aspx?EventGroupId=96&LanguageId=2",
           "fetched_at": "2026-12-26T00:24:58+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.mynewsdesk.com/se/midnattsloppet-nordic-ab/pressreleases/loeparglaedje-och-gemenskap-foerenar-tusentals-midnattsloppet-laddar-foer-2027-3475028",
+          "fetched_at": "2026-12-26T02:23:37+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://midnattsloppet.com/startavgifter/",
+          "fetched_at": "2026-12-26T02:27:01+01:00"
         }
       ],
       "headline": "Registration costs 599 SEK for the 5K or 10K on 14 August 2027.",
       "notes": [
-        "The organizer lists further price increases without dates."
+        "This late-night run has filled Södermalm’s streets since 1982. Music, lights and cheering crowds line the course.",
+        "Runners wear matching race shirts. The Stockholm edition sold out in 2026.",
+        "The organizer lists further price increases but has yet to announce the dates."
       ],
       "badge": "registering",
       "next_deadline": {
@@ -545,10 +585,18 @@
           "field": "price_tiers",
           "source_url": "https://www.lidingoloppet.se/hem/om-anmalan",
           "fetched_at": "2026-12-26T00:24:59+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.lidingoloppet.se/tcs-lidingoloppet/tcs-lidingoloppet-30km",
+          "fetched_at": "2026-12-26T02:24:15+01:00"
         }
       ],
       "headline": "Registration is open for the 30K and 15K on 25 September 2027 and the 10K and 4K on 26 September.",
-      "notes": [],
+      "notes": [
+        "The classic 30K mixes flat meadows and gravel roads with steep climbs on trails.",
+        "At Fågelöudde, halfway through the 30K, the aid station offers bananas, buns and pickles alongside water and sports drink."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -633,11 +681,18 @@
           "field": "registration_url",
           "source_url": "https://anmalan.kungsholmenrunt.se/Web/Step1.aspx?EventGroupId=97",
           "fetched_at": "2026-12-26T00:24:59+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
         }
       ],
       "headline": "Registration for 8 May 2027 costs 399 SEK for the 10K or 499 SEK for the half marathon at the advertised entry level.",
       "notes": [
-        "The organizer prices this entry level by places 501–2,000. COOP members pay 299 SEK for the 10K or 399 SEK for the half."
+        "Both races start and finish in Rålambshovsparken. Long, flat straights give way to a twistier finish.",
+        "The half marathon circles Kungsholmen twice and adds a loop through the park. Pacers are available.",
+        "For places 501–2,000, Coop members pay 299 SEK for the 10K or 399 SEK for the half."
       ],
       "badge": "registering",
       "next_deadline": {
@@ -748,10 +803,18 @@
           "field": "registration_opens",
           "source_url": "https://hasselbyloppet.se/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://hasselbyloppet.se/info/inbjudan-2027.aspx",
+          "fetched_at": "2026-12-26T02:24:15+01:00"
         }
       ],
       "headline": "Enter the 3 October 2027 10K for 395 SEK through 2 May, before the fee rises to 445 SEK.",
-      "notes": [],
+      "notes": [
+        "This flat 10K runs through Hässelby, Grimsta, Råcksta and Vällingby. You start on grass, run mostly on asphalt and finish on the track at Hässelby IP.",
+        "The start is about 400 metres from the stadium. Pacers are available for a range of finish times."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -909,10 +972,24 @@
           "field": "price_tiers",
           "source_url": "https://stockholmmarathon.se/premiarhalvan/",
           "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://stockholmmarathon.se/premiarmilen/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://stockholmmarathon.se/premiarhalvan/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
         }
       ],
       "headline": "The 3 April 2027 10K costs 595 SEK and the 24 April half marathon costs 695 SEK through 4 April.",
-      "notes": [],
+      "notes": [
+        "Premiärmilen takes you around Norra Djurgården. The start and finish are about 500 metres from Universitetet metro station, and your 10K result can help seed you for Stockholm Marathon.",
+        "Premiärhalvan runs through Södra Djurgården, with the start and finish at Sportgärdet. The half marathon has a three-hour time limit.",
+        "Pacers can help you stay on target for your chosen finish time."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "race_day",
@@ -1019,10 +1096,18 @@
           "field": "price_tiers",
           "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
           "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
         }
       ],
       "headline": "The 4 September 2027 10K costs 595 SEK through 13 January, then 645 SEK.",
-      "notes": [],
+      "notes": [
+        "Women and girls can run, jog or walk this 10K on Södra Djurgården. The last of 12 start groups is for walkers and easy joggers.",
+        "Timing is optional and costs the same either way. You can also opt out of the medal."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -1152,11 +1237,17 @@
           "field": "price_tiers",
           "source_url": "https://varruset.se/wp-content/uploads/VR2027-prisstege-V2-Vaxjo_Vanersborg_Stockholm.png",
           "fetched_at": "2026-12-26T00:27:41+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://varruset.se/stockholm-2/",
+          "fetched_at": "2026-12-26T02:23:00+01:00"
         }
       ],
       "headline": "Individual entry for 20 May 2027 costs 345 SEK through 27 January, then 420 SEK.",
       "notes": [
-        "The organizer gives 18:30 as the first start. The race offers a 2.5K route and an officially measured 5K."
+        "Both routes start and finish at Stora Skuggan on Norra Djurgården. Universitetet is the nearest metro station.",
+        "The 5K is officially measured. Team entry includes a picnic after the finish."
       ],
       "badge": "registering",
       "next_deadline": {
@@ -1266,11 +1357,17 @@
           "field": "registration_opens",
           "source_url": "https://blodomloppet.se/anmalan-ar-oppen-samma-pris-i-hela-sverige/",
           "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://blodomloppet.se/vara-lopp/stockholm/",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Choose 2 or 3 June 2027 and enter the 5K or 10K for 380 SEK through 26 May.",
       "notes": [
-        "Individual entry rises to 480 SEK on 27 May. Team registration closes on 26 May."
+        "This Djurgården event raises awareness of blood donation. There’s a 5K walk as well as timed runs, and registered blood donors can collect a gift at the blood centre’s tent.",
+        "Team entries close on 26 May. From 27 May, only individual entries are available at 480 SEK."
       ],
       "badge": "registering",
       "next_deadline": {
@@ -1359,10 +1456,18 @@
           "field": "price_tiers",
           "source_url": "https://mittlopp.se/anm/run-for-pride-2027/running-diva-10km?lang=sv",
           "fetched_at": "2026-12-26T00:26:19+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/run-for-pride-2027",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Register for the 5K or 10K on 20 May 2027 for 595 SEK.",
-      "notes": [],
+      "notes": [
+        "Run on Djurgården in support of LGBTQI+ rights. The organizer gives 100 SEK from each ticket to RFSL’s work in Sweden and abroad.",
+        "The event area opens at 16:00. A separate 5K Pets Run starts at 16:30, an hour before the main races."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "race_day",
@@ -1486,10 +1591,18 @@
           "field": "registration_url",
           "source_url": "https://www.uppsalamarathon.se/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.uppsalamarathon.se/distanser/",
+          "fetched_at": "2026-12-26T02:23:37+01:00"
         }
       ],
       "headline": "Registration for 16 October 2027 costs 910 SEK for the marathon, 710 SEK for the half or 2,000 SEK per relay team.",
-      "notes": [],
+      "notes": [
+        "The marathon starts and finishes at Uppsala Castle. Its single loop takes in the shores of Lake Ekoln, the Fyris River and the burial mounds at Gamla Uppsala.",
+        "The half marathon follows the second half of the full course, including the pedestrian street through the city centre."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "race_day",
@@ -1663,10 +1776,23 @@
           "field": "registration_url",
           "source_url": "https://events.marathongruppen.se/1e4d970e7bb271bd7ea3",
           "fetched_at": "2026-12-26T00:25:20+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://hostrusket.se/",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://hostrusket.se/10-kilometer/",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Enter by 27 April 2027 for 395 SEK for the 10K or 495 SEK for the half marathon or marathon.",
-      "notes": [],
+      "notes": [
+        "This autumn race uses a measured 10K loop on Norra Djurgården. The half and full marathon start with a short loop, followed by two or four laps respectively.",
+        "Half and full marathon runners can leave their own fuel at the lap station. Sports drinks and sweet and salty snacks are also available there."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -1808,10 +1934,18 @@
           "field": "price_tiers",
           "source_url": "https://s3.amazonaws.com/hakuapps/prod/c8abbf690be89a3cce4c0fdfda4d00f7947ac575.png?1789378586",
           "fetched_at": "2026-12-26T00:31:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-26T02:23:02+01:00"
         }
       ],
       "headline": "Adult entry for the 30 January 2027 5K or 10K costs 595 SEK through 11 January, then 695 SEK.",
-      "notes": [],
+      "notes": [
+        "Run through Skansen and Djurgården after dark. Torches, fire baskets and a fire show light up the course.",
+        "Children aged 7–11 have their own 1.3 km race. Dogs aren’t allowed inside Skansen."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -1992,11 +2126,17 @@
           "field": "registration_url",
           "source_url": "https://raceid.com/sv/races/15113/about",
           "fetched_at": "2026-12-26T00:25:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://api.raceid.com/api/v2/web/races/15113",
+          "fetched_at": "2026-12-26T02:23:37+01:00"
         }
       ],
       "headline": "The 1 May 2027 marathon costs 700 SEK, and the half marathon and 10K cost 550 and 450 SEK through 30 March.",
       "notes": [
-        "RaceID lists 31 March as the first day of the 600 SEK half marathon and 500 SEK 10K fees."
+        "The flat city course passes landmarks including Aseatornet, Turbinhuset and the Steam Hotel. Look out for the graffiti wall along the way.",
+        "On 31 March, entry rises to 600 SEK for the half marathon and 500 SEK for the 10K."
       ],
       "badge": "registering",
       "next_deadline": {
@@ -2132,10 +2272,23 @@
           "field": "race_day",
           "source_url": "https://enter.lidingoloppet.se/Web/Step1.aspx?EventGroupId=2",
           "fetched_at": "2026-12-26T00:25:48+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.lidingoloppet.se/lidingoloppet-varmilen/startinformation",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Register for 17 April 2027 at 200 SEK for the 5K or 300 SEK for the 10K through 28 February.",
-      "notes": [],
+      "notes": [
+        "Winding woodland paths open onto meadows and the archipelago coast. The trails are mostly soft underfoot, with a few hills.",
+        "All distances start at Lidingövallen. Your result can earn you a better starting position at September’s TCS Lidingöloppet."
+      ],
       "badge": "registering",
       "next_deadline": {
         "type": "price_bump",
@@ -2211,11 +2364,17 @@
           "field": "capacity_status",
           "source_url": "https://api.raceid.com/api/v2/web/races/15181",
           "fetched_at": "2026-12-26T00:26:18+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.soderrunt.se/",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Enter the 5 June 2027 10K for 549 SEK through 6 January, before the fee rises to 599 SEK.",
       "notes": [
-        "The organizer offers race-day entry at 699 SEK if places remain."
+        "The 15th edition follows the water for one flat evening lap of Södermalm. The post-race party has music, food and drinks and is open to ages 18 and up.",
+        "Race-day entry costs 699 SEK if places remain."
       ],
       "name": "Söder Runt",
       "location": "Stockholm",
@@ -2320,10 +2479,18 @@
           "field": "price_tiers",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
           "fetched_at": "2026-12-26T00:27:00+01:00"
+        },
+        {
+          "field": "notes",
+          "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
+          "fetched_at": "2026-12-26T02:23:01+01:00"
         }
       ],
       "headline": "Late entry costs 450 SEK for the 5K or 10K on 31 December 2026.",
-      "notes": [],
+      "notes": [
+        "Vallentuna’s 44th New Year’s Eve race gives every finisher a medal. Recreational entrants also have a chance to win a prize in the draw.",
+        "Underfoot conditions vary from year to year. The organizer suggests checking whether studded shoes would help on race day."
+      ],
       "name": "Nyårsloppet Vallentuna",
       "location": "Vallentuna",
       "edition_year": 2026,
