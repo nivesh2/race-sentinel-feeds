@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:27:05+01:00",
+  "generated_at": "2026-12-29T00:29:58+01:00",
   "city": "Berlin",
   "timezone": "Europe/Berlin",
   "currency": "EUR",
@@ -1308,42 +1308,42 @@
         {
           "field": "race_day",
           "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:11+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "registration_opens",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.berliner-silvesterlauf.de/",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:10+01:00"
         },
         {
           "field": "race_days",
           "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2026-12-28T10:25:25+01:00"
+          "fetched_at": "2026-12-29T00:29:11+01:00"
         }
       ],
       "location": "Berlin",
