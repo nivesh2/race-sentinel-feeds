@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:39:38+01:00",
+  "generated_at": "2026-12-28T10:27:05+01:00",
   "city": "Stockholm",
   "timezone": "Europe/Stockholm",
   "currency": "SEK",
@@ -1893,55 +1893,60 @@
         "wording": "The 5K and 10K are open for registration.",
         "first_detected": "2026-11-12"
       },
-      "registration_opens": "not announced",
+      "registration_opens": "2026-03-23",
       "sources": [
-        {
-          "field": "race_day",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-12-26T00:25:23+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-12-26T00:25:23+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-12-26T00:25:23+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-12-26T00:25:23+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
-          "fetched_at": "2026-12-26T00:25:23+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
-          "fetched_at": "2026-12-26T00:30:44+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
-          "fetched_at": "2026-12-26T00:30:44+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://s3.amazonaws.com/hakuapps/prod/c8abbf690be89a3cce4c0fdfda4d00f7947ac575.png?1789378586",
-          "fetched_at": "2026-12-26T00:31:00+01:00"
-        },
         {
           "field": "notes",
           "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
           "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-28T10:25:27+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-28T10:25:27+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
+          "fetched_at": "2026-12-28T10:25:28+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
+          "fetched_at": "2026-12-28T10:25:28+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
+          "fetched_at": "2026-12-28T10:25:28+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://s3.amazonaws.com/hakuapps/prod/c8abbf690be89a3cce4c0fdfda4d00f7947ac575.png?1789378586",
+          "fetched_at": "2026-12-28T10:25:26+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://events.marathongruppen.se/6c6fa98256498c8c5b54",
+          "fetched_at": "2026-12-28T10:25:28+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://organizations.marathongruppen.se/sites/organization_sites/55847eae87047fb1a7b0/pages/om_loppet",
+          "fetched_at": "2026-12-28T10:25:27+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://s3.amazonaws.com/hakuapps/prod/c8abbf690be89a3cce4c0fdfda4d00f7947ac575.png?1789378586",
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         }
       ],
-      "headline": "Adult entry for the 30 January 2027 5K or 10K costs 595 SEK through 11 January, then 695 SEK.",
+      "headline": "Adult entry for the 30 January 2027 5K or 10K costs 595 SEK through 11 January 2027, then 695 SEK.",
       "notes": [
         "Run through Skansen and Djurgården after dark. Torches, fire baskets and a fire show light up the course.",
         "Children aged 7–11 have their own 1.3 km race. Dogs aren’t allowed inside Skansen."
@@ -2343,32 +2348,32 @@
         {
           "field": "race_day",
           "source_url": "https://www.soderrunt.se/",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://www.soderrunt.se/",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://www.soderrunt.se/",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://www.soderrunt.se/",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.soderrunt.se/",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://api.raceid.com/api/v2/web/races/15181",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         }
       ],
       "headline": "Enter the 5 June 2027 10K for 549 SEK through 6 January, before the fee rises to 599 SEK.",
@@ -2463,27 +2468,27 @@
         {
           "field": "race_day",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.svenskalag.se/vallentunafk-nyarsloppet/sida/61447/inbjudan",
-          "fetched_at": "2026-12-27T00:35:29+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         }
       ],
       "headline": "Late entry costs 450 SEK for the 5K or 10K on 31 December 2026.",
@@ -2712,84 +2717,84 @@
       ],
       "sources": [
         {
-          "field": "race_day",
+          "field": "notes",
           "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",
           "fetched_at": "2026-12-27T00:35:48+01:00"
         },
         {
           "field": "race_day",
+          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",
+          "fetched_at": "2026-12-28T10:25:26+01:00"
+        },
+        {
+          "field": "race_day",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "race_day",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "race_day",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/DGPSUEXZWAGAEZTSPB?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",
-          "fetched_at": "2026-12-27T00:35:48+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",
-          "fetched_at": "2026-12-27T00:35:48+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/DGPSUEXZWAGAEZTSPB?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/DGPSUEXZWAGAEZTSPB?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/NRTKNIUIBZHVOYAHTQ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/FJOQIFQIPYRCFXGIBJ?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
+          "fetched_at": "2026-12-28T10:25:26+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://mittlopp.se/anm/stadion-marathon-2027/DGPSUEXZWAGAEZTSPB?lang=sv",
-          "fetched_at": "2026-12-27T00:36:15+01:00"
-        },
-        {
-          "field": "notes",
-          "source_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",
-          "fetched_at": "2026-12-27T00:35:48+01:00"
+          "fetched_at": "2026-12-28T10:25:25+01:00"
         }
       ],
       "official_url": "https://mittlopp.se/Anmalan/Arrangemangsgrupp/stadion-marathon-2027",

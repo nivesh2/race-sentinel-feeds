@@ -27,6 +27,17 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:[Reg Opens Today] Winter Run Stockholm 2027
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+DTSTAMP:20261228T092705Z
+UID:winter-run-stockholm-2027-reg-opens@race-sentinel-feeds
+DESCRIPTION:Winter Run Stockholm 2027. Registration: https://events.marath
+ ongruppen.se/6c6fa98256498c8c5b54
+TRANSP:TRANSPARENT
+URL:https://events.marathongruppen.se/6c6fa98256498c8c5b54
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Reg Opens Today] Västerås Marathon 2027
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
