@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:09:09+01:00",
+  "generated_at": "2027-01-01T00:32:30+01:00",
   "city": "Berlin",
   "timezone": "Europe/Berlin",
   "currency": "EUR",
@@ -407,11 +407,6 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "race_day",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
           "field": "edition_year",
           "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
@@ -460,6 +455,11 @@
           "field": "notes",
           "source_url": "https://berlin-laeuft.de/s25berlin/",
           "fetched_at": "2026-12-26T02:25:20+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-01T00:30:39+01:00"
         }
       ],
       "location": "Berlin",
@@ -1207,71 +1207,24 @@
     {
       "slug": "silvesterlauf-berlin",
       "name": "Berliner Silvesterlauf",
-      "edition_year": 2026,
-      "race_day": "2026-12-31",
-      "distances": [
-        "4K",
-        "6K",
-        "10K"
-      ],
-      "registration_opens": "2026-09-17",
-      "price_tiers": [
-        {
-          "distance": "4K",
-          "price": 17,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 1 (adult)"
-        },
-        {
-          "distance": "4K",
-          "price": 28,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 2 (adult)"
-        },
-        {
-          "distance": "6K",
-          "price": 17,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 1 (adult)"
-        },
-        {
-          "distance": "6K",
-          "price": 28,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 2 (adult)"
-        },
-        {
-          "distance": "10K",
-          "price": 17,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 1 (adult)"
-        },
-        {
-          "distance": "10K",
-          "price": 28,
-          "currency": "EUR",
-          "valid_until": "not announced",
-          "label": "Level 2 (adult)"
-        }
-      ],
-      "capacity_status": "sold_out",
-      "capacity_wording": "The organizer marks all three distances sold out.",
-      "registration_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
+      "edition_year": 2027,
+      "race_day": "2027-12-31",
+      "distances": [],
+      "registration_opens": "not announced",
+      "price_tiers": "not announced",
+      "capacity_status": "upcoming",
+      "capacity_wording": "The organizer has listed the event date. Runner entry details are still pending.",
+      "registration_url": "not announced",
       "official_url": "https://www.berliner-silvesterlauf.de/",
-      "badge": "sold_out",
-      "headline": "The 4K, 6K and 10K races on 31 December 2026 are all sold out.",
+      "badge": "opens_soon",
+      "headline": "The 49th Berliner Silvesterlauf is scheduled for 31 December 2027, with runner registration details pending.",
       "next_deadline": {
         "type": "race_day",
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "label": "Race day"
       },
       "notes": [
-        "The trails start near Mommsenstadion in Grunewald. The 6K climbs Teufelsberg, while the 10K takes on both Teufelsberg and Drachenberg.",
+        "The 2026 race started near Mommsenstadion in Grunewald. The 6K climbed Teufelsberg, and the 10K also climbed Drachenberg.",
         "Expect costumes on the course and a Berliner Pfannkuchen, a local doughnut, at the finish."
       ],
       "sources": [
@@ -1291,11 +1244,6 @@
           "fetched_at": "2026-12-26T00:25:00+01:00"
         },
         {
-          "field": "edition_year",
-          "source_url": "https://www.berliner-silvesterlauf.de/",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
           "field": "notes",
           "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
           "fetched_at": "2026-12-26T02:23:02+01:00"
@@ -1307,69 +1255,32 @@
         },
         {
           "field": "race_day",
-          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
+          "source_url": "https://www.scc-events.com/volunteer",
+          "fetched_at": "2027-01-01T00:30:40+01:00"
         },
         {
-          "field": "distances",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
+          "field": "edition_year",
+          "source_url": "https://www.scc-events.com/volunteer",
+          "fetched_at": "2027-01-01T00:30:40+01:00"
         },
         {
           "field": "capacity_status",
-          "source_url": "https://www.berliner-silvesterlauf.de/",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
+          "source_url": "https://www.scc-events.com/volunteer",
+          "fetched_at": "2027-01-01T00:30:40+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
+          "fetched_at": "2027-01-01T00:30:32+01:00"
         },
         {
-          "field": "race_days",
+          "field": "notes",
           "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2026-12-31T19:08:11+01:00"
+          "fetched_at": "2027-01-01T00:30:33+01:00"
         }
       ],
       "location": "Berlin",
-      "race_days": [
-        {
-          "distance": "4K",
-          "label": "4K",
-          "bucket": "other",
-          "date": "2026-12-31",
-          "start_time": "12:00"
-        },
-        {
-          "distance": "6K",
-          "label": "6K",
-          "bucket": "other",
-          "date": "2026-12-31",
-          "start_time": "12:30"
-        },
-        {
-          "distance": "10K",
-          "label": "10K",
-          "bucket": "10k",
-          "date": "2026-12-31",
-          "start_time": "13:00"
-        }
-      ]
+      "race_days": []
     },
     {
       "slug": "berlin-summer-half",
