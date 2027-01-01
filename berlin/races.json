@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:32:30+01:00",
+  "generated_at": "2027-01-02T00:37:23+01:00",
   "city": "Berlin",
   "timezone": "Europe/Berlin",
   "currency": "EUR",
@@ -39,69 +39,9 @@
       ],
       "sources": [
         {
-          "field": "registration_opens",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "official_url",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "name",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.generali-berlin-marathon.com/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.generali-berlin-marathon.com/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
           "field": "notes",
@@ -112,6 +52,71 @@
           "field": "notes",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
           "fetched_at": "2026-12-26T02:24:15+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "official_url",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.generali-berlin-marathon.com/en/",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
         }
       ],
       "location": "Berlin",
@@ -160,69 +165,9 @@
       ],
       "sources": [
         {
-          "field": "registration_opens",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "official_url",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "name",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
           "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
           "field": "notes",
@@ -238,6 +183,71 @@
           "field": "notes",
           "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
           "fetched_at": "2026-12-26T02:24:15+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/registration/run",
+          "fetched_at": "2027-01-02T00:32:52+01:00"
+        },
+        {
+          "field": "official_url",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.generali-berliner-halbmarathon.de/en/your-race/race-day-for-participants",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
         }
       ],
       "location": "Berlin",
@@ -389,7 +399,7 @@
       "capacity_wording": "Davengo offers registration for all four individual distances.",
       "registration_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
       "official_url": "https://berlin-laeuft.de/s25berlin/",
-      "badge": "registering",
+      "badge": "price_hike_soon",
       "headline": "Enter by 15 January 2027 for 30 EUR (5K), 40 EUR (10K), 55 EUR (half) or 60 EUR (25K) before each fee rises by 5 EUR.",
       "next_deadline": {
         "type": "price_bump",
@@ -407,48 +417,8 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "edition_year",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "name",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
           "field": "registration_opens",
           "source_url": "https://berlin-laeuft.de/blog/die-anmeldung-ist-geoffnet-sichere-dir-deinen-startplatz-fur-den-s-25-berlin-2027/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://berlin-laeuft.de/s25berlin/preise-und-infos/",
-          "fetched_at": "2026-12-26T00:28:19+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
@@ -457,9 +427,49 @@
           "fetched_at": "2026-12-26T02:25:20+01:00"
         },
         {
+          "field": "edition_year",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
           "field": "race_day",
           "source_url": "https://www.davengo.com/v3/event/register/s-25-berlin-2027/overview",
-          "fetched_at": "2027-01-01T00:30:39+01:00"
+          "fetched_at": "2027-01-02T00:34:24.650000+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://berlin-laeuft.de/s25berlin/preise-und-infos/",
+          "fetched_at": "2027-01-02T00:34:06.616000+01:00"
         }
       ],
       "location": "Berlin",
@@ -534,36 +544,6 @@
           "price": 55,
           "currency": "EUR",
           "valid_until": "not announced"
-        },
-        {
-          "distance": "4.2K",
-          "price": 27,
-          "currency": "EUR",
-          "valid_until": "2026-10-18"
-        },
-        {
-          "distance": "4.2K",
-          "price": 29,
-          "currency": "EUR",
-          "valid_until": "2027-02-28"
-        },
-        {
-          "distance": "4.2K",
-          "price": 32,
-          "currency": "EUR",
-          "valid_until": "2027-06-30"
-        },
-        {
-          "distance": "4.2K",
-          "price": 37,
-          "currency": "EUR",
-          "valid_until": "2027-09-26"
-        },
-        {
-          "distance": "4.2K",
-          "price": 45,
-          "currency": "EUR",
-          "valid_until": "not announced"
         }
       ],
       "capacity_status": "open",
@@ -593,54 +573,54 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
+          "field": "notes",
+          "source_url": "https://berlin-laeuft.de/great10k/",
+          "fetched_at": "2026-12-26T02:25:20+01:00"
+        },
+        {
           "field": "price_tiers",
           "source_url": "https://berlin-laeuft.de/great10k/preise-und-infos/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:23.407000+01:00"
         },
         {
           "field": "race_day",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "name",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "location",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "edition_year",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         },
         {
           "field": "race_days",
           "source_url": "https://www.davengo.com/v3/event/register/berliner-morgenpost-great-10k-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "notes",
-          "source_url": "https://berlin-laeuft.de/great10k/",
-          "fetched_at": "2026-12-26T02:25:20+01:00"
+          "fetched_at": "2027-01-02T00:34:26.093000+01:00"
         }
       ],
       "location": "Berlin",
@@ -755,46 +735,6 @@
           "fetched_at": "2026-12-26T00:29:33+01:00"
         },
         {
-          "field": "name",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://berlin-laeuft.de/tierparklauf/preise-und-infos/",
-          "fetched_at": "2026-12-26T00:29:33+01:00"
-        },
-        {
           "field": "registration_opens",
           "source_url": "https://berlin-laeuft.de/tierparklauf/anmeldung-fuer-tierparklauf-2027-geoeffnet/",
           "fetched_at": "2026-12-26T00:29:33+01:00"
@@ -823,6 +763,46 @@
           "field": "notes",
           "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
           "fetched_at": "2026-12-26T00:29:33+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.davengo.com/v3/event/register/volvo-tierparklauf-2027/overview",
+          "fetched_at": "2027-01-02T00:34:26.190000+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://berlin-laeuft.de/tierparklauf/preise-und-infos/",
+          "fetched_at": "2027-01-02T00:34:24.964000+01:00"
         }
       ],
       "location": "Berlin",
@@ -936,69 +916,9 @@
       ],
       "sources": [
         {
-          "field": "name",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "official_url",
-          "source_url": "https://www.berliner-frauenlauf.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:26+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
           "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:26+01:00"
         },
         {
           "field": "notes",
@@ -1014,6 +934,66 @@
           "field": "notes",
           "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
           "fetched_at": "2026-12-26T02:27:02+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.berliner-frauenlauf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "official_url",
+          "source_url": "https://www.berliner-frauenlauf.de/en/",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.berliner-frauenlauf.de/en/event/event-info",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
         }
       ],
       "location": "Berlin",
@@ -1099,69 +1079,9 @@
       ],
       "sources": [
         {
-          "field": "race_day",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "name",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "official_url",
-          "source_url": "https://www.berlin-citynight.de/en/",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
-        },
-        {
           "field": "race_days",
           "source_url": "https://www.berlin-citynight.de/en/registration/registration",
           "fetched_at": "2026-12-26T00:25:00+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
-          "fetched_at": "2026-12-26T00:27:27+01:00"
         },
         {
           "field": "notes",
@@ -1177,6 +1097,66 @@
           "field": "notes",
           "source_url": "https://www.berlin-citynight.de/en/registration/registration",
           "fetched_at": "2026-12-26T02:27:02+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.berlin-citynight.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:53+01:00"
+        },
+        {
+          "field": "official_url",
+          "source_url": "https://www.berlin-citynight.de/en/",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.berlin-citynight.de/en/event/event-info",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         }
       ],
       "location": "Berlin",
@@ -1254,29 +1234,29 @@
           "fetched_at": "2026-12-26T02:23:02+01:00"
         },
         {
+          "field": "notes",
+          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
+          "fetched_at": "2027-01-01T00:30:33+01:00"
+        },
+        {
           "field": "race_day",
           "source_url": "https://www.scc-events.com/volunteer",
-          "fetched_at": "2027-01-01T00:30:40+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "edition_year",
           "source_url": "https://www.scc-events.com/volunteer",
-          "fetched_at": "2027-01-01T00:30:40+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.scc-events.com/volunteer",
-          "fetched_at": "2027-01-01T00:30:40+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.berliner-silvesterlauf.de/anmelden/anmeldung",
-          "fetched_at": "2027-01-01T00:30:32+01:00"
-        },
-        {
-          "field": "notes",
-          "source_url": "https://www.berliner-silvesterlauf.de/event/event-info",
-          "fetched_at": "2027-01-01T00:30:33+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         }
       ],
       "location": "Berlin",
@@ -1328,61 +1308,6 @@
       "location": "Berlin",
       "sources": [
         {
-          "field": "name",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "edition_year",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "race_day",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "distances",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "registration_opens",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "price_tiers",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "capacity_status",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "registration_url",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "official_url",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "location",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
-          "field": "race_days",
-          "source_url": "https://www.summerhalf.de/en/registration/registration",
-          "fetched_at": "2026-12-26T00:25:41+01:00"
-        },
-        {
           "field": "notes",
           "source_url": "https://www.summerhalf.de/en/",
           "fetched_at": "2026-12-26T02:23:02+01:00"
@@ -1391,6 +1316,61 @@
           "field": "notes",
           "source_url": "https://www.summerhalf.de/en/registration/registration",
           "fetched_at": "2026-12-26T02:23:02+01:00"
+        },
+        {
+          "field": "name",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "edition_year",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "race_day",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "distances",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "registration_opens",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "price_tiers",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "capacity_status",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "registration_url",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "official_url",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "location",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
+        },
+        {
+          "field": "race_days",
+          "source_url": "https://www.summerhalf.de/en/registration/registration",
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         }
       ],
       "next_deadline": {
@@ -1438,64 +1418,64 @@
       "location": "Berlin",
       "sources": [
         {
+          "field": "notes",
+          "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
+          "fetched_at": "2026-12-26T02:23:03+01:00"
+        },
+        {
           "field": "name",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "edition_year",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "race_day",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "distances",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "registration_opens",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "price_tiers",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "capacity_status",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "registration_url",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "official_url",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "location",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         },
         {
           "field": "race_days",
           "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T00:24:59+01:00"
-        },
-        {
-          "field": "notes",
-          "source_url": "https://www.generali-berlin-marathon.com/en/registration/5k",
-          "fetched_at": "2026-12-26T02:23:03+01:00"
+          "fetched_at": "2027-01-02T00:32:54+01:00"
         }
       ],
       "next_deadline": {
